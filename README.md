@@ -43,6 +43,24 @@ Starter sets are not Premodern editions, so their basics are left out. When an a
 the black-bordered printing wins, then the earliest. That gives 226 artworks on 13 tabloid sheets,
 listed in `data/lands.csv`. `--paper`, `--gap-mm`, `--pages` and `--lossless` work here too.
 
+### Decks from premodernmagic.com
+
+```bash
+.venv/bin/python -m premodern_cube --premodernmagic-decks
+```
+
+Writes one tabloid PDF per decklist on premodernmagic.com/decks (17 decks) to `output/decks/`.
+Each PDF has 5 sheets:
+
+- The first slot on sheet 1 is a decklist card, 63 × 88 mm like the rest, listing the main deck (by group)
+  and the sideboard. The font size adjusts to fill the card.
+- Then come all 60 main-deck and 15 sideboard cards, one image per copy.
+- Basic lands rotate through the black-bordered Premodern artworks, so a deck's 23 Islands are 23 different Islands.
+
+The site's "Download text file of deck" button builds its file in the browser from
+`_serverside/get-decks.php`. That JSON is cached in `cache/premodernmagic/`; `--refresh-listing` fetches it again.
+The same text files are saved next to the PDFs as `premodernmagic.com__<deck>__.txt`.
+
 Files written to `data/`:
 
 - `decks.json`: every deck with its placement, event, date, mainboard and sideboard

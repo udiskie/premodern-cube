@@ -6,6 +6,7 @@ import sys
 from . import config
 from .images import download_all, prepare
 from .lands import select_basics
+from . import premodernmagic as pmm
 from .pdf import PAPERS, build
 from .rank import rank
 from .scrape import scrape
@@ -31,11 +32,15 @@ def main(argv=None) -> int:
     ap.add_argument("--output", default=None, help="output PDF path")
     ap.add_argument("--lands", action="store_true",
                     help="instead of the cube, print every basic-land artwork from the Premodern editions (output/lands.pdf)")
+    ap.add_argument("--premodernmagic-decks", action="store_true",
+                    help="one PDF per decklist on premodernmagic.com/decks, with a decklist card first (output/decks/)")
     args = ap.parse_args(argv)
     config.ensure_dirs()
 
     if args.lands:
         return build_lands(args)
+    if args.premodernmagic_decks:
+        return build_premodernmagic_decks(args)
 
     decks = scrape(refresh_listing=args.refresh_listing)
     ranked = rank(decks, include_sideboard=args.include_sideboard)
@@ -123,6 +128,65 @@ def build_lands(args) -> int:
     print(f"Sheets:              {sheets} × {args.paper} ({per_page} per sheet)")
     print(f"Verification:        {'OK' if ok else 'FAILED'}")
     return 0 if ok else 1
+
+
+def build_premodernmagic_decks(args) -> int:
+    decks = pmm.fetch(refresh=args.refresh_listing)
+    names = sorted({n for d in decks for cards in d["main"].values() for n, _ in cards} |
+                   {n for d in decks for n, _ in d["sideboard"]})
+    spells = [n for n in names if n not in pmm.BASICS]
+    chosen, unmatched = match(spells)
+
+    # Basic lands rotate through the black-bordered artworks of the Premodern editions.
+    arts: dict[str, list[dict]] = {}
+    for card in select_basics():
+        if card["name"] in pmm.BASICS and card.get("border_color") == "black":
+            arts.setdefault(card["name"], []).append(card)
+
+    def printing(name: str, copy: int) -> dict | None:
+        if name in arts:
+            return arts[name][copy % len(arts[name])]
+        return chosen.get(normalize(name))
+
+    plans = []
+    for d in decks:
+        cards, missing = [], []
+        entries = [(n, q) for group in d["main"].values() for n, q in group] + d["sideboard"]
+        seen: dict[str, int] = {}
+        for name, qty in entries:
+            for _ in range(qty):
+                k = seen.get(name, 0)
+                seen[name] = k + 1
+                card = printing(name, k)
+                (cards.append(card) if card else missing.append(name))
+        plans.append((d, cards, sorted(set(missing))))
+
+    unique = {c["id"]: c for _, cards, _ in plans for c in cards}
+    failed = download_all(list(unique.values()))
+    paths = {cid: prepare(c, lossless=args.lossless) for cid, c in unique.items()}
+
+    pmm.DECKS_DIR.mkdir(parents=True, exist_ok=True)
+    all_ok, per_page = True, PAPERS[args.paper][2] * PAPERS[args.paper][3]
+    print()
+    for d, cards, missing in plans:
+        stem = pmm.slug(d["name"])
+        (pmm.DECKS_DIR / f"premodernmagic.com__{d['name']}__.txt").write_bytes(pmm.text_export(d).encode("utf-8"))
+        items = [pmm.decklist_card(d)] + [paths[c["id"]] for c in cards if paths.get(c["id"])]
+        if args.pages:
+            items = items[: args.pages * per_page]
+        out = pmm.DECKS_DIR / (f"{stem}.pdf" if args.paper == "tabloid" else f"{stem}_{args.paper}.pdf")
+        sheets = build(items, out, paper=args.paper, gap_mm=args.gap_mm, title=f"{d['name']} (Premodern)")
+        print(f"[deck] {d['name']}: {len(cards)} cards + decklist → {out.name}, {sheets} sheets"
+              + (f" — MISSING: {', '.join(missing)}" if missing else ""))
+        all_ok &= verify(out, args.paper, out.with_name(out.stem + "_page1.png")) and not missing
+
+    print("\n=== Summary ===")
+    print(f"Decks:            {len(decks)} (PDFs and .txt lists in {pmm.DECKS_DIR})")
+    print(f"Unmatched names:  {len(unmatched)}" + (f" — {', '.join(unmatched)}" if unmatched else ""))
+    if failed:
+        print(f"Image failures:   {len(failed)} — {', '.join(failed)} (re-run to retry)")
+    print(f"Verification:     {'OK' if all_ok else 'FAILED'}")
+    return 0 if all_ok else 1
 
 
 if __name__ == "__main__":

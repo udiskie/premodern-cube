@@ -47,7 +47,7 @@ def _crop_marks(c: canvas.Canvas, xs, ys, x0, y0, x1, y1, page_w, page_h) -> Non
         c.line(x1 + MARK_OFFSET, y, x1 + MARK_OFFSET + len_h, y)
 
 
-def build(images: list[Path], out_path: Path, paper: str = "tabloid", gap_mm: float = 0.0, title: str = "") -> int:
+def build(images: list, out_path: Path, paper: str = "tabloid", gap_mm: float = 0.0, title: str = "") -> int:
     page_w, page_h, cols, rows, gap, x0, y0 = grid(paper, gap_mm)
     x1, y1 = page_w - x0, page_h - y0
     xs = sorted({round(x0 + i * (CARD_W + gap) + d, 4) for i in range(cols) for d in (0, CARD_W)})
@@ -67,7 +67,12 @@ def build(images: list[Path], out_path: Path, paper: str = "tabloid", gap_mm: fl
             col, row = i % cols, i // cols
             x = x0 + col * (CARD_W + gap)
             y = y1 - (row + 1) * CARD_H - row * gap  # fill from the top row down
-            c.drawImage(str(img), x, y, width=CARD_W, height=CARD_H)
+            if callable(img):  # a card drawn in code, e.g. a decklist
+                c.saveState()
+                img(c, x, y, CARD_W, CARD_H)
+                c.restoreState()
+            else:
+                c.drawImage(str(img), x, y, width=CARD_W, height=CARD_H)
         _crop_marks(c, xs, ys, x0, y0, x1, y1, page_w, page_h)
         c.setFont("Helvetica", 6)
         c.setFillColorRGB(0.35, 0.35, 0.35)
