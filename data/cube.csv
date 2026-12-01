@@ -1,0 +1,361 @@
+position,rank,name,decks,set,collector_number,frame,border,released_at,premodern,highres_png,scryfall_id
+1,295,Abeyance,3,WTH,1,1997,black,1997-06-09,legal,True,125a355d-bfcf-4125-aa6c-35e7dea6f63e
+2,208,Absolute Law,5,USG,2,1997,black,1998-10-12,legal,True,59d1f05b-f165-47c7-8a78-3b60ee3298ca
+3,289,Academy Rector,3,UDS,1,1997,black,1999-06-07,legal,True,4367bc78-0912-4abd-8edd-bc792558d01a
+4,319,Akroma's Vengeance,3,ONS,2,1997,black,2002-10-07,legal,True,5e33aaf7-7490-4b64-a966-82fbf7ca8686
+5,122,"Akroma, Angel of Wrath",8,LGN,1,1997,black,2003-02-03,legal,True,814245de-6105-43ef-acbf-d12d304b6331
+6,97,Armageddon,11,POR,5,1997,black,1997-05-01,legal,True,2073ca8b-2bca-4539-94d7-989da157e4b8
+7,73,Aura of Silence,14,WTH,7,1997,black,1997-06-09,legal,True,57e6c366-b8c7-4f66-b8e1-82dc69c0081c
+8,62,Circle of Protection: Red,16,TMP,11,1997,black,1997-10-14,legal,True,cc38872d-f389-43aa-b6f7-97b2c90e5a1f
+9,212,Cleansing Meditation,5,TOR,3,1997,black,2002-02-04,legal,True,fd6609ef-71af-4775-affc-34153700c556
+10,98,Decree of Justice,11,SCG,8,1997,black,2003-05-26,legal,True,5e8a7e5c-f252-4de8-94d7-e7327210bf26
+11,25,Disenchant,27,MIR,10,1997,black,1996-10-08,legal,True,71e27cbc-d986-437a-9195-6f5e065a49a2
+12,80,Enlightened Tutor,13,MIR,14,1997,black,1996-10-08,legal,True,cbac1d27-15e2-4e2f-82ab-625a16e096cb
+13,281,Eternal Dragon,3,SCG,12,1997,black,2003-05-26,legal,True,0596928c-2b20-4dbb-aa78-3ab6c3ce0d72
+14,37,Exalted Angel,21,ONS,28,1997,black,2002-10-07,legal,True,c2213eac-cea4-4dfd-90c4-c1f466967e2e
+15,290,Glory,3,JUD,11,1997,black,2002-05-27,legal,True,7a414f0e-b157-4570-8213-1c58a96bf7a5
+16,323,Monk Realist,3,USG,21,1997,black,1998-10-12,legal,True,7a7fe9f1-f3c0-43e4-aa30-d0bdab4ae94d
+17,83,Mother of Runes,12,ULG,14,1997,black,1999-02-15,legal,True,0b1a46ab-95cb-4c24-924f-fc2afd4fcac7
+18,307,Orim's Chant,3,PLS,11,1997,black,2001-02-05,legal,True,055afa78-b969-498f-a3ad-c792426e5ee6
+19,325,Presence of the Master,3,USG,32,1997,black,1998-10-12,legal,True,849adb29-61ad-4307-98b9-61e33aec6500
+20,308,Prismatic Strands,3,JUD,18,1997,black,2002-05-27,legal,True,3454ef42-2e0b-4ce4-945f-e4ec3e83c39d
+21,163,Ramosian Sergeant,6,MMQ,39,1997,black,1999-10-04,legal,True,ef2b036d-5721-4a6e-bf43-69148b90da10
+22,40,Ray of Revelation,21,JUD,20,1997,black,2002-05-27,legal,True,6d762c8c-6172-4dc0-8fcc-d0f6dd8ca013
+23,302,Renewed Faith,3,ONS,50,1997,black,2002-10-07,legal,True,1ea572b5-ff68-45aa-8200-78ee7f64a0ce
+24,249,Replenish,4,UDS,15,1997,black,1999-06-07,legal,True,7fd2fe13-bbc0-42b7-bc42-3b51910ce118
+25,257,Reprisal,4,7ED,33★,1997,black,2001-04-11,legal,True,3f73b0f4-cf49-4ae3-8117-0e2e37c7ab31
+26,326,Reya Dawnbringer,3,INV,33,1997,black,2000-10-02,legal,True,e1e0e72b-e65e-4578-b610-9f529daa32d7
+27,147,Sacred Ground,7,STH,12,1997,black,1998-03-02,legal,True,37ae4b01-a9c1-4eec-9204-78cb2508e0df
+28,283,Savannah Lions,3,DMR,270,1997,black,2023-01-13,legal,True,e79d52e0-dfa6-4ac0-909e-81d1a16b84b4
+29,314,Scour,3,UDS,18,1997,black,1999-06-07,legal,True,cac5162e-39ea-4f01-92eb-182fe23c1608
+30,36,Seal of Cleansing,22,NEM,18,1997,black,2000-02-14,legal,True,af6c921e-1b82-412c-9979-adfdf83440f7
+31,315,Serra Avatar,3,USG,45,1997,black,1998-10-12,legal,True,288b0976-78e8-4fbe-8607-2e55d8761d3e
+32,221,Silver Knight,4,SCG,23,1997,black,2003-05-26,legal,True,93f559da-08ad-402d-8c6b-3050bce5867b
+33,292,Soltari Champion,3,STH,18,1997,black,1998-03-02,legal,True,a112edf3-c976-426c-a407-e86255586e41
+34,174,Sphere of Law,6,ODY,50,1997,black,2001-10-01,legal,True,f3451ddf-efec-474b-884c-64288e5552d2
+35,316,Spiritual Focus,3,MMQ,49,1997,black,1999-10-04,legal,True,8521ae08-eb46-45ff-8fc4-62d8b07cfac2
+36,6,Swords to Plowshares,47,BRC,75,1997,black,2022-11-18,legal,True,0f34ecf6-460c-4451-b26c-a1fced340c92
+37,181,Tireless Tribe,5,ODY,56,1997,black,2001-10-01,legal,True,1d23e47a-21d5-4d7e-8aa0-3b3064da5967
+38,81,Warmth,13,TMP,51,1997,black,1997-10-14,legal,True,d7dbeea8-06b0-4482-bdae-aa82b9db8856
+39,234,Weathered Wayfarer,4,ONS,59,1997,black,2002-10-07,legal,True,f6601ab1-3862-4aff-82be-be15493fe4b0
+40,155,Whipcorder,6,ONS,60,1997,black,2002-10-07,legal,True,3bf6987e-a6e4-4a88-af0b-cf3b2d2b80c7
+41,262,Worship,4,USG,57,1997,black,1998-10-12,legal,True,908781a0-1ba4-4027-bd9d-13f9faf08686
+42,79,Wrath of God,13,POR,39,1997,black,1997-05-01,legal,True,d75d8204-6f9d-4a7a-bb8b-d51ac65a30fa
+43,88,Accumulated Knowledge,11,NEM,26,1997,black,2000-02-14,legal,True,ab061406-38f4-40e7-a9ea-e3cbcaabc127
+44,44,Annul,20,USG,59,1997,black,1998-10-12,legal,True,3f8c73ff-be92-41ca-93a7-76f9823adb38
+45,61,Blue Elemental Blast,16,LEA,49,1993,black,1993-08-05,legal,True,20d666ef-39bf-4fbf-8201-5f1056539da2
+46,264,Capsize,4,TMP,55,1997,black,1997-10-14,legal,True,e538b359-d893-422d-9d60-5f3e8ee0fa9e
+47,152,Careful Study,6,ODY,70,1997,black,2001-10-01,legal,True,dea15b53-2940-40e7-8d48-8ec11341da83
+48,164,Chain of Vapor,6,ONS,73,1997,black,2002-10-07,legal,True,30f6b4a2-5780-46e9-b239-459d2cf37743
+49,196,Chill,5,TMP,56,1997,black,1997-10-14,legal,True,5a7bd777-6f11-441e-887f-9cee1ef96035
+50,225,Circular Logic,4,TOR,33,1997,black,2002-02-04,legal,True,cd9198d6-201d-4175-8f70-eef92d7d5bb5
+51,280,Cloud of Faeries,3,ULG,29,1997,black,1999-02-15,legal,True,4e76d04a-0038-4b5b-a026-3056ee940da9
+52,32,Counterspell,22,TMP,57,1997,black,1997-10-14,legal,True,dacdd380-71cf-4832-bd02-3697501325f3
+53,236,Daze,4,NEM,30,1997,black,2000-02-14,legal,True,d03bff25-0d5e-4dcf-8d75-6df846afea3b
+54,211,Deep Analysis,5,TOR,36,1997,black,2002-02-04,legal,True,01e3c2e9-d8df-4a7a-be86-7be8c6254fa2
+55,334,Drifting Djinn,2,USG,71,1997,black,1998-10-12,legal,True,971d0eda-91b8-48f2-a988-016bcc7ab35e
+56,313,Envelop,3,JUD,39,1997,black,2002-05-27,legal,True,e7ed250e-12d0-4ebc-9410-5711e71c6d1f
+57,48,Fact or Fiction,18,INV,57,1997,black,2000-10-02,legal,True,7fd4d018-dcf3-4439-8445-02d66e44f7d3
+58,266,Flash of Insight,4,JUD,40,1997,black,2002-05-27,legal,True,ffaab905-0b97-42c2-a1a3-1e72275caa82
+59,206,Foil,5,PCY,34,1997,black,2000-06-05,legal,True,870fb793-3107-4cb2-ba78-34fbf5c9da2f
+60,322,Forbid,3,EXO,35,1997,black,1998-06-15,legal,True,29df5ef7-d679-4543-bdb7-3984155c87e0
+61,296,Frantic Search,3,ULG,32,1997,black,1999-02-15,legal,True,1904db14-6df7-424f-afa5-e3dfab31300a
+62,300,Future Sight,3,ONS,84,1997,black,2002-10-07,legal,True,688bd665-4948-4961-aec5-f17782257f9b
+63,148,Gilded Drake,7,USG,76,1997,black,1998-10-12,legal,True,8de3fdae-cc2c-4a14-b15b-4fe1a983dfbf
+64,220,Gush,4,MMQ,82,1997,black,1999-10-04,legal,True,e755bbef-bf34-49c0-ae72-d70e3599de52
+65,268,Hibernation,4,USG,79,1997,black,1998-10-12,legal,True,68b7444c-fabb-4437-8db9-a1008ea09415
+66,49,Hydroblast,18,ICE,72,1993,black,1995-06-03,legal,True,f62716f0-fde2-49ef-b8a4-c1b03f451194
+67,91,Impulse,11,VIS,34,1997,black,1997-02-03,legal,True,9d710a97-062f-4773-b6c6-8aeddeb3b6e8
+68,242,Intuition,4,TMP,70,1997,black,1997-10-14,legal,True,c99f6785-e5a1-4fdc-9fb5-e1a372e7e848
+69,343,Keeneye Aven,2,LGN,41,1997,black,2003-02-03,legal,True,1a355c58-cd28-4d2d-9df1-91b4196b01ef
+70,297,Lat-Nam's Legacy,3,ALL,30a,1993,black,1996-06-10,legal,True,e3b3420b-424e-4c30-b329-bc4447f121d3
+71,43,Mana Leak,20,STH,36,1997,black,1998-03-02,legal,True,abcaf16d-aa02-43e2-aa38-bb1835d47a05
+72,232,Merfolk Looter,4,EXO,39,1997,black,1998-06-15,legal,True,0fbb1c41-388f-4ff2-af37-ad64a0f4618e
+73,138,Miscalculation,7,ULG,36,1997,black,1999-02-15,legal,True,4b4956a2-9a39-4152-9c98-70e4b2acfa26
+74,197,Misdirection,5,MMQ,87,1997,black,1999-10-04,legal,True,581ad59c-29e9-4498-a6fd-33bf21e8e7c4
+75,271,Morphling,4,USG,85,1997,black,1998-10-12,legal,True,812f4d5c-aacf-4bd8-849d-80a357a7804d
+76,347,Opt,2,INV,64,1997,black,2000-10-02,legal,True,958262ec-8e52-40cf-a9fd-a60e42643e15
+77,275,Patron Wizard,3,ODY,89,1997,black,2001-10-01,legal,True,10b863b8-7780-4bbe-a7f8-46bfdcb34a2b
+78,348,Pendrell Drake,2,USG,86,1997,black,1998-10-12,legal,True,986b6708-5ed4-4085-b9b7-d359b2d5b26f
+79,112,Portent,9,ICE,90,1993,black,1995-06-03,legal,True,e040be83-3fb5-4da5-ba7a-4923b8854b74
+80,351,Primoc Escapee,2,LGN,49,1997,black,2003-02-03,legal,True,e6cb3e72-bb64-4b1e-a54b-1fe4fb4ad4c9
+81,146,Prohibit,7,INV,67,1997,black,2000-10-02,legal,True,0daa5458-2a97-40d0-b18d-2381a7a68ee1
+82,298,Quiet Speculation,3,JUD,49,1997,black,2002-05-27,legal,True,71a314fa-293b-486f-95d8-267d340e4d8e
+83,355,Sandbar Merfolk,2,USG,94,1997,black,1998-10-12,legal,True,65ce3960-abf1-4f28-8434-ab3b27d3b7cb
+84,356,Sandbar Serpent,2,USG,95,1997,black,1998-10-12,legal,True,b3b430ec-28e1-4b2c-bea8-3bfd3a0e8cf8
+85,284,Standstill,3,ODY,102,1997,black,2001-10-01,legal,True,3ede3f6f-e642-4fe4-aa37-0f01cdf4d149
+86,233,Stifle,4,SCG,52,1997,black,2003-05-26,legal,True,2d7643c0-b2db-478f-944e-b27b77bad3eb
+87,223,Stormscape Apprentice,4,INV,75,1997,black,2000-10-02,legal,True,1eb42f39-9187-44e4-aa34-14ab31977199
+88,259,Teferi's Response,4,INV,78,1997,black,2000-10-02,legal,True,f3bb2df8-c559-4a34-83b0-d48fbc694cc8
+89,278,Vision Charm,3,VIS,49,1997,black,1997-02-03,legal,True,78b384d3-3adf-493a-8b89-bfe68fd1c3e2
+90,207,Waterfront Bouncer,5,MMQ,114,1997,black,1999-10-04,legal,True,8dbdce9e-94fa-4ed5-9b97-d2026cffe7cb
+91,175,Wonder,6,JUD,54,1997,black,2002-05-27,legal,True,44670666-9028-4b4a-a5af-a3bf35fc6a21
+92,141,Animate Dead,7,P22,7,1997,black,2022-10-01,legal,True,f9e02314-bb21-48d0-b0c9-2824583b9c6f
+93,320,Ascendant Evincar,3,NEM,51,1997,black,2000-02-14,legal,True,e5c87c93-8cf4-4d1a-9bb8-349600da55bc
+94,124,Bad Moon,8,TSB,38,1997,black,2006-10-06,legal,True,58fbbc7f-1d6e-4a6c-b5df-33bc275ee514
+95,167,Bane of the Living,6,LGN,60,1997,black,2003-02-03,legal,True,f45ebf65-77b8-41bc-b913-d864c4a00549
+96,201,Black Knight,5,F02,4,1997,black,2002-01-01,legal,True,d49d78b6-2bc7-4f1f-9448-c26f9ce00272
+97,310,Bone Shredder,3,ULG,49,1997,black,1999-02-15,legal,True,ece050ad-788e-4451-b773-ca42c37549d2
+98,182,Cabal Archon,5,ONS,129,1997,black,2002-10-07,legal,True,4bdf6e2a-1bf5-4d63-a58b-883cfb1ea0fa
+99,5,Cabal Therapy,54,JUD,62,1997,black,2002-05-27,legal,True,0a5df970-c6ba-4824-b8ba-67244aec2b82
+100,102,Carnophage,10,EXO,53,1997,black,1998-06-15,legal,True,d17c057f-cb1b-4895-831a-fb35c75d3845
+101,299,Chain of Smog,3,ONS,132,1997,black,2002-10-07,legal,True,6bfe64f9-8b03-41f6-a47b-fade397ad9d1
+102,149,Chainer's Edict,7,TOR,57,1997,black,2002-02-04,legal,True,014af391-3b4a-4aab-a3e9-f60e61016985
+103,128,Contagion,8,ALL,45,1993,black,1996-06-10,legal,True,00c8f94a-7690-47f5-b664-61411a32ab74
+104,235,Contamination,4,USG,123,1997,black,1998-10-12,legal,True,86067dfe-65c3-4c96-bccd-b3915d6663f9
+105,12,Dark Ritual,38,MIR,116,1997,black,1996-10-08,legal,True,1b5fc7ce-0618-4145-b8aa-bc871e4afa99
+106,214,Dark Supplicant,4,LGN,64,1997,black,2003-02-03,legal,True,eb685932-5df5-4f26-9633-b1daa8925359
+107,274,Dauthi Slayer,3,TMP,126,1997,black,1997-10-14,legal,True,652ccd79-aefd-4b45-b747-75190da0cfc6
+108,265,Decree of Pain,4,SCG,64,1997,black,2003-05-26,legal,True,e1958a07-fc75-41cd-ac45-d92d49587754
+109,304,Desolation Angel,3,APC,38,1997,black,2001-06-04,legal,True,445127d4-8afb-47cf-b2a1-564540b1fdae
+110,18,Diabolic Edict,33,TMP,128,1997,black,1997-10-14,legal,True,a2ecf2ee-1e2d-4ab2-8b2c-717c794b09b2
+111,252,Diabolic Intent,4,PLS,42,1997,black,2001-02-05,legal,True,76d1b5c5-cc47-465f-8549-4fd1ca4280df
+112,173,Drain Life,6,MIR,118,1997,black,1996-10-08,legal,True,e8f030a5-62c6-439d-93b6-43f2cf927a7f
+113,336,Drinker of Sorrow,2,LGN,66,1997,black,2003-02-03,legal,True,2bc8758b-68cc-45ab-85d0-b870cef7dd85
+114,2,Duress,67,USG,132,1997,black,1998-10-12,legal,True,ca367f49-0f4a-4b7f-8104-851893fbcd8a
+115,24,Dystopia,28,ALL,47,1993,black,1996-06-10,legal,True,5f8bb451-706d-44ff-bbad-9ddc6f9f786a
+116,3,Engineered Plague,64,ULG,51,1997,black,1999-02-15,legal,True,27e158d5-efb2-4f90-8898-60ede98f7d29
+117,111,Exhume,9,USG,134,1997,black,1998-10-12,legal,True,a88b23ce-ce19-47da-b9f2-055a4d6bdc79
+118,238,Funeral Charm,4,VIS,61,1997,black,1997-02-03,legal,True,e79d7240-2014-4838-bace-80666192a73e
+119,231,Gempalm Polluter,4,LGN,70,1997,black,2003-02-03,legal,True,8e9943ac-9e3f-4ee0-b5fd-3b0fb17097d8
+120,34,Gloom,22,LEA,110,1993,black,1993-08-05,legal,True,a8d10bc7-daeb-4c0d-9e4a-8eae8d11699f
+121,46,Graveborn Muse,20,LGN,73,1997,black,2003-02-03,legal,True,aa432e4e-ff23-4ad2-8d0a-403efee86f11
+122,209,Grinning Demon,5,ONS,153,1997,black,2002-10-07,legal,True,72de2f66-0b86-4c21-b4c8-c2d97e3fd095
+123,82,Haunting Echoes,13,ODY,142,1997,black,2001-10-01,legal,True,aca4c571-48b8-4150-93f8-4cb5c8e797c4
+124,50,Hypnotic Specter,17,LEA,112,1993,black,1993-08-05,legal,True,b43b900f-2d9b-442b-9699-058483604ec9
+125,241,Ihsan's Shade,4,JP1,2,1997,black,2002-07-01,legal,True,56d13d28-811d-4e13-9d93-e5051b15dd14
+126,118,Infest,9,ONS,157,1997,black,2002-10-07,legal,True,b7890ba2-aa42-4c8d-bbc1-94fb1d4150fc
+127,123,Innocent Blood,8,ODY,145,1997,black,2001-10-01,legal,True,d26af8f6-df64-4027-880c-f2fae2d8103f
+128,269,Kaervek's Spite,4,VIS,63,1997,black,1997-02-03,legal,True,d385b9e5-e13d-4098-ba74-ea55bde164d9
+129,125,Knight of Stromgald,8,ICE,138,1993,black,1995-06-03,legal,True,2b87069b-ebaf-4705-b5da-446932af9b73
+130,253,Living Death,4,TMP,142,1997,black,1997-10-14,legal,True,6c820476-fbda-4073-baf6-51e71f45ed58
+131,177,Lord of the Undead,5,PLS,44,1997,black,2001-02-05,legal,True,0a7f50f4-37a0-476e-8655-edba228aafd6
+132,344,Mesmeric Fiend,2,TOR,69,1997,black,2002-02-04,legal,True,b6edd4ea-c587-4d93-a675-4cdec3e0b1ca
+133,115,Nantuko Shade,9,TOR,74,1997,black,2002-02-04,legal,True,2ed9dc9c-b92b-4305-8c54-1a63f750f8d1
+134,219,Nether Spirit,4,MMQ,149,1997,black,1999-10-04,legal,True,220217c5-408c-40df-8133-da16b13d4f21
+135,324,Oath of Ghouls,3,EXO,69,1997,black,1998-06-15,legal,True,1102f35a-ae62-479d-b61c-31a82978aedd
+136,41,Perish,21,TMP,147,1997,black,1997-10-14,legal,True,e47ace1d-73de-44aa-a3fe-2e2a21ebec79
+137,106,Phyrexian Arena,10,APC,47,1997,black,2001-06-04,legal,True,84e19975-e3e1-453b-b902-a1b1fc1d8504
+138,189,Phyrexian Negator,5,UDS,65,1997,black,1999-06-07,legal,True,45a02d67-5931-49ae-a28e-57aa6f9c7f83
+139,301,Phyrexian Rager,3,APC,49,1997,black,2001-06-04,legal,True,3addf34c-ea54-42a3-bccd-b73453d964d2
+140,108,Plaguebearer,10,EXO,71,1997,black,1998-06-15,legal,True,a8493df6-9954-4e33-867c-ca4bcf3953b2
+141,294,Planar Void,3,USG,149,1997,black,1998-10-12,legal,True,b035c718-ac11-4c97-a9bb-0cd88dc71904
+142,350,Pox,2,ICE,158,1993,black,1995-06-03,legal,True,a914138c-a593-414c-bbcb-83d3c1bc4f6f
+143,179,Priest of Gix,5,USG,150,1997,black,1998-10-12,legal,True,64166899-fcc6-4000-9994-643f5a4cd214
+144,120,Putrid Imp,8,TOR,77,1997,black,2002-02-04,legal,True,1b9e6c5c-4bc4-4f41-8c2c-f5b8c97c53c5
+145,352,Rain of Tears,2,POR,106,1997,black,1997-05-01,legal,True,803ba4ef-24ed-4f45-aed8-f9442322e31e
+146,353,Rancid Earth,2,TOR,78,1997,black,2002-02-04,legal,True,23d07a96-85ba-4714-94a5-4a8125954f58
+147,55,Ravenous Rats,16,P02,87,1997,black,1998-06-24,legal,True,8899244b-737a-43a9-9241-15a650b47bed
+148,75,Reanimate,13,TMP,151,1997,black,1997-10-14,legal,True,ae1ef31c-8ca5-444c-8f39-e1d1827318f5
+149,255,Recurring Nightmare,4,EXO,72,1997,black,1998-06-15,legal,True,c8173030-1c33-417c-b8e9-79231b6a85a7
+150,103,Rotlung Reanimator,10,ONS,164,1997,black,2002-10-07,legal,True,87b29d1e-9c06-4ad1-8178-b3eaa212f6f1
+151,89,Sarcomancy,11,TMP,154,1997,black,1997-10-14,legal,True,eb5730f5-a44c-4f75-a26f-90815cfcd31e
+152,272,Scion of Darkness,4,LGN,79,1997,black,2003-02-03,legal,True,497c2629-1263-48a4-9c31-7f052808b2b8
+153,277,Shallow Grave,3,MIR,141,1997,black,1996-10-08,legal,True,d5c782cc-c951-4c6f-a93f-774ae6c1c214
+154,229,Shepherd of Rot,4,ONS,168,1997,black,2002-10-07,legal,True,952c021f-74c9-455f-9cd9-f0d354e8bea8
+155,100,Sickening Dreams,11,TOR,83,1997,black,2002-02-04,legal,True,9396ac77-9f53-46bd-b126-02441a0f5594
+156,258,Silent Specter,4,ONS,169,1997,black,2002-10-07,legal,True,bfd891ba-cf6a-4b83-a421-3a7c346ada31
+157,52,Skeletal Scrying,17,ODY,161,1997,black,2001-10-01,legal,True,ee49bae4-b53f-4d62-9ba6-6105b0087bcf
+158,230,Skittering Skirge,4,USG,158,1997,black,1998-10-12,legal,True,93aba9d5-5f96-4aba-8248-74398b8bfe9d
+159,11,Smother,40,ONS,170,1997,black,2002-10-07,legal,True,9a8321af-d667-44e7-8c03-3957286604b9
+160,31,Snuff Out,24,MMQ,162,1997,black,1999-10-04,legal,True,18a3cca1-e50e-49b6-9e1a-f86640e3b177
+161,107,Spinning Darkness,10,WTH,81,1997,black,1997-06-09,legal,True,58e64a8e-84b1-416c-9fa7-8b10130dc9e9
+162,317,Sutured Ghoul,3,JUD,73,1997,black,2002-05-27,legal,True,f769536f-def1-40b8-863f-ba12c7cb0d87
+163,166,Unearth,6,ULG,72,1997,black,1999-02-15,legal,True,b6cb2549-e485-44d6-9d65-7605c568909e
+164,192,Unmask,5,MMQ,168,1997,black,1999-10-04,legal,True,2db7a0e6-eea5-4fa6-ac14-401411b106cc
+165,329,Visara the Dreadful,3,ONS,179,1997,black,2002-10-07,legal,True,ce6adcfe-b0f7-4a96-bab2-f76c84ef5ca6
+166,23,Withered Wretch,30,LGN,86,1997,black,2003-02-03,legal,True,b8a82948-503f-4ad4-9e3c-c080c16afd63
+167,227,Wretched Anurid,4,ONS,183,1997,black,2002-10-07,legal,True,aab525ad-1f62-4d9c-9b74-c7b0048da452
+168,157,Zombie Infestation,6,ODY,170,1997,black,2001-10-01,legal,True,ccd5f98a-7ab5-44b3-850c-b50963dace66
+169,87,Anarchy,12,ICE,170,1993,black,1995-06-03,legal,True,28d941da-b5cb-4b7e-84f2-ece883f89af3
+170,129,Anger,8,JUD,77,1997,black,2002-05-27,legal,True,fa2920af-e6a1-4939-ab59-67af4430e5b8
+171,331,Avalanche Riders,2,ULG,74,1997,black,1999-02-15,legal,True,3bdc5330-c76b-40ca-a694-58fa4b9b7304
+172,224,Burning Wish,4,JUD,83,1997,black,2002-05-27,legal,True,1c9b692a-e832-4612-a6ec-93b52f6a0410
+173,333,Covetous Dragon,2,UDS,80,1997,black,1999-06-07,legal,True,c5f37e36-c004-4b89-a668-5cd984c59019
+174,312,Crater Hellion,3,USG,179,1997,black,1998-10-12,legal,True,2382e525-1750-484a-bf95-dbb42bbb30ae
+175,67,Earthquake,15,POR,124,1997,black,1997-05-01,legal,True,272f65a3-3c0c-417d-b5b6-276a643d643e
+176,184,Fireblast,5,VIS,79,1997,black,1997-02-03,legal,True,b1eb5b2c-1f02-48a6-a287-88eb189d6780
+177,161,Firebolt,6,ODY,193,1997,black,2001-10-01,legal,True,d5e45005-dd81-4d80-b043-02f719aca929
+178,246,Firestorm,4,WTH,101,1997,black,1997-06-09,legal,True,e674aa8a-668a-4345-95ee-73a0b87bbcb1
+179,305,Flametongue Kavu,3,PLS,60,1997,black,2001-02-05,legal,True,e5056bca-bd90-4b50-8630-105558f8ef92
+180,240,Gempalm Incinerator,4,LGN,94,1997,black,2003-02-03,legal,True,2687c311-fd0c-4fe0-bce8-e3f412216796
+181,215,Goblin Lackey,4,USG,190,1997,black,1998-10-12,legal,True,9b848caa-aad8-4060-8f86-304a8556de2d
+182,216,Goblin Matron,4,P02,100,1997,black,1998-06-24,legal,True,f99dc21c-8600-49bf-b0a3-c981f7ec7ac3
+183,176,Goblin Piledriver,5,ONS,205,1997,black,2002-10-07,legal,True,f6c4df1f-f148-42ec-8e22-e7114216927d
+184,217,Goblin Ringleader,4,APC,62,1997,black,2001-06-04,legal,True,b6b2cd77-9552-48b1-80cb-26966323c1ea
+185,131,Goblin Sharpshooter,8,ONS,207,1997,black,2002-10-07,legal,True,7e689df7-b85d-4346-bee8-5e978b5cbbbc
+186,267,Goblin Tinkerer,4,MIR,180,1997,black,1996-10-08,legal,True,e6529852-8b3e-4a70-a4a1-029e012231c6
+187,218,Goblin Warchief,4,SCG,97,1997,black,2003-05-26,legal,True,66864a4b-8924-40ef-a337-15b12413a158
+188,340,Goblin Welder,2,ULG,80,1997,black,1999-02-15,legal,True,6171e136-1167-4329-acb2-6853d3a814e5
+189,47,Grim Lavamancer,19,TOR,100,1997,black,2002-02-04,legal,True,5dd72697-24be-42c7-a6d9-a837bdbd4662
+190,92,Incinerate,11,MIR,184,1997,black,1996-10-08,legal,True,409b2be8-5bb6-45e0-ab87-ca73b4e3a396
+191,342,Jackal Pup,2,TMP,183,1997,black,1997-10-14,legal,True,3707ab74-9aec-4d30-86e0-ffa5f72d5b4f
+192,14,Lightning Bolt,37,JGP,1,1997,black,1998-01-01,legal,True,6e8b2951-3c66-4042-add9-b2615951ba52
+193,69,Mogg Fanatic,14,TMP,190,1997,black,1997-10-14,legal,True,ca2ecfd4-c874-4468-8601-87aa110d5a00
+194,165,Mogg Salvage,6,NEM,94,1997,black,2000-02-14,legal,True,403aa48c-b684-4c54-8863-460958055a1f
+195,66,Overload,15,INV,157,1997,black,2000-10-02,legal,True,c91fca91-7296-422e-b251-d571b710ff71
+196,282,Petradon,3,TOR,108,1997,black,2002-02-04,legal,True,75ac6311-8516-4db2-8c1f-626f0db0d36f
+197,178,Pillage,5,7ED,207★,1997,black,2001-04-11,legal,True,0a4fc2a6-02ff-406c-8a8e-c97ea54b3f8b
+198,195,Price of Progress,5,EXO,95,1997,black,1998-06-15,legal,True,8e5283db-3e22-4862-9d95-56d03d09c2ae
+199,15,Pyroblast,35,SLD,2707,1997,black,2026-10-26,legal,True,df13dd0a-f313-426d-9227-f81aacbed791
+200,21,Pyroclasm,31,POR,143,1997,black,1997-05-01,legal,True,de214247-e5e3-4d8f-935a-797218416be1
+201,168,Pyrokinesis,6,ALL,78,1993,black,1996-06-10,legal,True,db2a5e85-6cbc-43c1-9362-4056ad017ef0
+202,226,Pyrostatic Pillar,4,SCG,100,1997,black,2003-05-26,legal,True,5973cd53-f6cd-4edc-b952-f6d3eef97988
+203,16,Red Elemental Blast,35,LEA,169,1993,black,1993-08-05,legal,True,776ad9be-3309-4f1d-9f27-6219d9477662
+204,139,Rorix Bladewing,7,ONS,224,1997,black,2002-10-07,legal,True,7f2caba5-9f30-4b5e-833e-68c85a47ef7c
+205,84,Seal of Fire,12,NEM,98,1997,black,2000-02-14,legal,True,37eaf1f6-4bdc-4669-9a15-50b65e016ccf
+206,250,Shattering Pulse,4,EXO,102,1997,black,1998-06-15,legal,True,89d3b846-6071-4d65-86ba-da08c4bd0aa1
+207,243,Siege-Gang Commander,4,SCG,103,1997,black,2003-05-26,legal,True,92e78cec-aaf9-4fe8-887b-b7e356d63315
+208,291,Slice and Dice,3,ONS,232,1997,black,2002-10-07,legal,True,59262684-86e3-4485-9e35-202771c3eaa6
+209,101,"Squee, Goblin Nabob",11,MMQ,214,1997,black,1999-10-04,legal,True,4ba8325a-1203-4125-9111-94d9e2b1f14b
+210,222,Stone Rain,4,MIR,194,1997,black,1996-10-08,legal,True,e64bc56f-9e0b-478e-9af4-5333ec2da1c3
+211,199,Sulfuric Vortex,5,SCG,106,1997,black,2003-05-26,legal,True,79955e27-eef7-43bd-9895-e9209ed1537f
+212,318,Urza's Rage,3,INV,178,1997,black,2000-10-02,legal,True,61a25a35-3ae4-471e-adcd-d8baf2f77b68
+213,261,Volcanic Spray,4,ODY,226,1997,black,2001-10-01,legal,True,97daab4b-d934-4a3f-a043-f7c9c1dd32bf
+214,121,Arrogant Wurm,8,TOR,120,1997,black,2002-02-04,legal,True,11b849c7-c91d-4c67-a357-f7d17f9b187a
+215,110,Basking Rootwalla,9,TOR,121,1997,black,2002-02-04,legal,True,1a67768a-6cd9-4163-b941-752f29c87a8d
+216,54,Birds of Paradise,16,7ED,231★,1997,black,2001-04-11,legal,True,ef7106d8-ec4f-4bc2-aa39-9a605b04cf88
+217,104,Blastoderm,10,NEM,102,1997,black,2000-02-14,legal,True,9db5d6c2-b11f-442a-b172-c0c99c9bec07
+218,20,Call of the Herd,31,ODY,231,1997,black,2001-10-01,legal,True,429a88cc-53db-4c5e-a061-f0f49a38c675
+219,247,Caller of the Claw,4,LGN,121,1997,black,2003-02-03,legal,True,a073459e-1f00-47e0-a1b3-d30203aa35d1
+220,311,City of Solitude,3,VIS,102,1997,black,1997-02-03,legal,True,be499b81-bb2d-4f1d-9deb-c8bfcdca8e13
+221,117,Compost,9,UDS,102,1997,black,1999-06-07,legal,True,2523c403-0025-48c7-8ff1-e66ca27ee585
+222,172,Crumble,6,ATQ,32,1993,black,1994-03-04,legal,True,d2101f86-8d3c-4ba8-ac42-bd3df0644280
+223,140,Deranged Hermit,7,ULG,101,1997,black,1999-02-15,legal,True,bf0e94c9-61c4-4cc0-b5ce-db62bc2660ee
+224,183,Elvish Spirit Guide,5,DMR,338,1997,black,2023-01-13,legal,True,02805527-943c-4d88-9d80-50ed71a14af2
+225,285,Fyndhorn Elves,3,P30A,3,1997,black,2022-09-02,legal,True,ef7a1bd1-abcd-4e06-9b38-f9e79bad71fa
+226,99,Gaea's Blessing,11,WTH,129,1997,black,1997-06-09,legal,True,ee83d511-57e0-40fb-a4db-62f6c2c39888
+227,130,Genesis,8,JUD,117,1997,black,2002-05-27,legal,True,b43aee5e-b12e-43ea-9fae-16310acdc640
+228,341,Hermit Druid,2,STH,108,1997,black,1998-03-02,legal,True,3efc0622-ac2c-4722-ba05-961cc98c5940
+229,158,Hidden Gibbons,6,ULG,104,1997,black,1999-02-15,legal,True,8f94da51-b4d9-4d79-9113-39f8f4a1be34
+230,270,Krosan Reclamation,4,JUD,122,1997,black,2002-05-27,legal,True,5b3c5144-7e15-46c6-b819-d729ecb30bb1
+231,162,Krosan Tusker,6,ONS,272,1997,black,2002-10-07,legal,True,0b872f85-60c5-44c4-956d-a8aa8132908b
+232,154,Llanowar Elves,6,7ED,253★,1997,black,2001-04-11,legal,True,6fca5b76-2e0b-4557-91c6-283000d17849
+233,346,Multani's Acolyte,2,ULG,108,1997,black,1999-02-15,legal,True,4e5fdecb-bca0-48ea-b5bb-d0886c7d3316
+234,194,"Multani, Maro-Sorcerer",5,ULG,107,1997,black,1999-02-15,legal,True,0d6cc98b-b376-40af-8308-198bab00b2b1
+235,145,Nantuko Vigilante,7,LGN,132,1997,black,2003-02-03,legal,True,e7474849-a6b4-4f3b-a836-37b88c26047b
+236,10,Naturalize,40,ONS,275,1997,black,2002-10-07,legal,True,c0acc41f-b55b-47cb-8803-d39d72788799
+237,109,Oath of Druids,9,EXO,115,1997,black,1998-06-15,legal,True,cf14de50-d123-400c-862e-2c95fd2aa23f
+238,276,Quirion Dryad,3,PLS,89,1997,black,2001-02-05,legal,True,f6841ae6-b15f-488e-9cae-2cc5ec668278
+239,228,Quirion Ranger,4,VIS,117,1997,black,1997-02-03,legal,True,56efe72c-6d7f-44f6-ac74-01af9305c4b6
+240,287,Rampant Growth,3,MIR,235,1997,black,1996-10-08,legal,True,a9dd8043-4099-42bb-9d54-4efc8b38fe18
+241,77,Rancor,13,ULG,110,1997,black,1999-02-15,legal,True,59e256c2-38df-4012-9308-ce17dd889e5f
+242,60,Ravenous Baloth,16,ONS,278,1997,black,2002-10-07,legal,True,c98182d6-5b25-4493-9286-f29633e1bec4
+243,90,Survival of the Fittest,11,EXO,129,1997,black,1998-06-15,legal,True,c060c178-3c0e-493f-b6f0-ead5b1d6f191
+244,28,Sylvan Library,26,DMR,350,1997,black,2023-01-13,legal,True,17788434-47c5-4290-8555-adc8171d55cd
+245,204,Sylvan Safekeeper,5,JUD,133,1997,black,2002-05-27,legal,True,f1b8413f-c9fc-4cea-b416-a1fcf651b009
+246,156,Tempting Wurm,6,ONS,291,1997,black,2002-10-07,legal,True,857c2b6c-cfdf-4c88-a334-2937cb7db603
+247,359,Terravore,2,ODY,278,1997,black,2001-10-01,legal,True,c39c412b-2f21-483a-b744-5d55bc007c0d
+248,273,Thornscape Battlemage,4,PLS,94,1997,black,2001-02-05,legal,True,13f24f89-3996-4740-a6c9-d26b8869554b
+249,29,Tranquil Domain,26,MIR,245,1997,black,1996-10-08,legal,True,801f34a6-9f22-43c2-b1e5-194395cc7da1
+250,151,Uktabi Orangutan,7,VIS,123,1997,black,1997-02-03,legal,True,101c7d58-43cc-4ebd-87f1-2016fbff56dd
+251,244,Verdant Force,4,TMP,263,1997,black,1997-10-14,legal,True,29bd094c-fcc1-4abf-ba3e-03a5b9b6d1c2
+252,153,Wall of Blossoms,6,STH,125,1997,black,1998-03-02,legal,True,7eb4a1a3-efcf-4c9a-ad1f-0a3f8f2b456f
+253,160,Wall of Roots,6,MIR,253,1997,black,1996-10-08,legal,True,aeb151d2-c313-44d2-972e-33487f070c23
+254,360,Wild Growth,2,7ED,282★,1997,black,2001-04-11,legal,True,c9a02887-beb9-454b-8592-f551f48cd93c
+255,70,Wild Mongrel,14,ODY,283,1997,black,2001-10-01,legal,True,5bb8dd5c-a79a-4afc-80b2-64645bb17a34
+256,330,Yavimaya Granger,3,ULG,118,1997,black,1999-02-15,legal,True,05414a41-b50c-49b6-9c27-f3170017d9b0
+257,309,Absorb,3,INV,226,1997,black,2000-10-02,legal,True,5d6a0f3e-457f-41f5-be26-5fb249874f1a
+258,142,Armadillo Cloak,7,INV,229,1997,black,2000-10-02,legal,True,9d816f98-6cb6-432c-b0a4-a0eed21658ac
+259,303,Blazing Specter,3,INV,236,1997,black,2000-10-02,legal,True,3bd397be-0e61-4f41-b0cf-f0c9d2440da7
+260,251,Death Grasp,4,APC,95,1997,black,2001-06-04,legal,True,0e893dd4-8c37-496e-bc39-cd83d42b4cc4
+261,337,Femeref Enchantress,2,VIS,129,1997,black,1997-02-03,legal,True,20ba72c7-7957-4d02-b41e-c0132fe1f2e6
+262,42,Fire // Ice,20,APC,128,1997,black,2001-06-04,legal,True,f98f4538-5b5b-475d-b98f-49d01dae6f04
+263,133,Gerrard's Verdict,7,APC,102,1997,black,2001-06-04,legal,True,583740c0-68cf-4205-b682-2f97c0880d42
+264,144,Hull Breach,7,PLS,111,1997,black,2001-02-05,legal,True,6907fa19-29ed-4319-8835-68f424c92831
+265,293,Iridescent Angel,3,ODY,288,1997,black,2001-10-01,legal,True,f3bce4f8-3a3f-4ec2-9b37-10bb12713afc
+266,159,Life // Death,6,APC,130,1997,black,2001-06-04,legal,True,7ab75cdb-93a1-4f78-b404-37566295c321
+267,135,Lightning Angel,7,APC,108,1997,black,2001-06-04,legal,True,6518d0c5-58ee-4089-bf19-5030d4319681
+268,27,Meddling Mage,26,PLS,116,1997,black,2001-02-05,legal,True,176f84c6-aa5e-449c-bd2b-cc91a898f0c7
+269,256,Mystic Snake,4,APC,112,1997,black,2001-06-04,legal,True,f098a28c-5f9b-4a2c-b109-c342365eb948
+270,95,Pernicious Deed,11,APC,114,1997,black,2001-06-04,legal,True,ae4cbb33-4947-49f0-b612-a92141fbfaa6
+271,96,Phantom Nishoba,11,JUD,140,1997,black,2002-05-27,legal,True,56ebc372-aabd-4174-a943-c7bf59e5028d
+272,203,Prophetic Bolt,5,APC,116,1997,black,2001-06-04,legal,True,79f74291-c452-4a60-bf5f-73efad6583d4
+273,198,Psychatog,5,ODY,292,1997,black,2001-10-01,legal,True,6757bf0e-489f-4be2-9e41-463b59f00dd1
+274,136,Shadowmage Infiltrator,7,ODY,294,1997,black,2001-10-01,legal,True,932ce702-565f-4d8c-b9fc-2d7c939ef7d7
+275,85,Terminate,12,PLS,128,1997,black,2001-02-05,legal,True,190ca502-672d-4cc0-b6e0-b9de517058d0
+276,63,Vindicate,15,APC,126,1997,black,2001-06-04,legal,True,2a1bfefd-dae8-49e9-9d56-cc852e3dc93b
+277,113,Black Vise,9,LEA,233,1993,black,1993-08-05,legal,True,76ac72f8-5b1e-4d67-a796-ef69cde27424
+278,202,Bottle Gnomes,5,TMP,278,1997,black,1997-10-14,legal,True,645297d1-ee77-4879-83eb-8114fbabb9a4
+279,279,Chromatic Sphere,3,INV,299,1997,black,2000-10-02,legal,True,920cd17f-9274-443e-906f-c9904f0658d5
+280,22,Cursed Scroll,31,TMP,281,1997,black,1997-10-14,legal,True,31415b9b-fb30-4132-a9a3-795b4573a901
+281,126,Cursed Totem,8,MIR,299,1997,black,1996-10-08,legal,True,cc99ee76-45b6-4f1d-b0b0-7da8775ca90c
+282,237,Defense Grid,4,ULG,125,1997,black,1999-02-15,legal,True,5c2592c9-7e64-40c1-a9cb-c0994094a1e0
+283,114,Ensnaring Bridge,9,STH,133,1997,black,1998-03-02,legal,True,27d838a1-2739-45f7-a856-6202334fa76a
+284,338,Fire Diamond,2,MIR,302,1997,black,1996-10-08,legal,True,bcca5bbe-df01-45ea-a6ac-4e3d1cf237c8
+285,339,Fluctuator,2,USG,295,1997,black,1998-10-12,legal,True,92078408-e0e4-443e-b0fd-aac0ac651f46
+286,306,Icy Manipulator,3,DKM,36★,1997,black,2001-12-01,legal,True,f4e5992d-22c2-4f9c-93db-2dc1e71f5672
+287,248,"Karn, Silver Golem",4,USG,298,1997,black,1998-10-12,legal,True,811a0988-2900-426c-9413-8f1778d99678
+288,56,Lotus Petal,16,TMP,294,1997,black,1997-10-14,legal,True,6c877da3-68fa-41d0-8a24-8c79fcd8ecc1
+289,68,Masticore,15,UDS,134,1997,black,1999-06-07,legal,True,908a2215-7231-43a4-8fec-5d1e4233c028
+290,345,Metalworker,2,UDS,135,1997,black,1999-06-07,legal,True,2050d414-71c7-4c42-a1ff-4c04068ba7f2
+291,185,Mind Stone,5,WTH,153,1997,black,1997-06-09,legal,True,162e81d3-6cd4-4cb8-8ed8-cfbd8d34ca71
+292,93,Mox Diamond,11,STH,138,1997,black,1998-03-02,legal,True,28028830-83ed-45e2-b495-3b9ad9d3e988
+293,116,Nevinyrral's Disk,9,LEA,266,1993,black,1993-08-05,legal,True,12926dc8-8e6f-4a47-a12b-4d674189615a
+294,170,Null Rod,6,WTH,154,1997,black,1997-06-09,legal,True,bc45f2cb-c256-4a0f-879a-c7db5b1a0b94
+295,186,Phyrexian Dreadnought,5,MIR,315,1997,black,1996-10-08,legal,True,7b8197b9-0cd1-4fa1-9668-d1b5f1759151
+296,4,Phyrexian Furnace,58,WTH,155,1997,black,1997-06-09,legal,True,e98bca31-8c05-430b-b5d7-331bdc55710a
+297,17,Powder Keg,34,UDS,136,1997,black,1999-06-07,legal,True,4d9715c2-9036-4ae2-a5b4-1b190d50c963
+298,245,Rejuvenation Chamber,4,NEM,137,1997,black,2000-02-14,legal,True,b97f86ce-4758-4ae3-af29-b08a4d771652
+299,191,Smokestack,5,USG,309,1997,black,1998-10-12,legal,True,6a37ab2d-094f-431e-878f-93aef0360413
+300,187,Sphere of Resistance,5,EXO,139,1997,black,1998-06-15,legal,True,17f4d2a5-bb85-4662-b2dd-a363ec7eab9b
+301,134,Tangle Wire,7,NEM,139,1997,black,2000-02-14,legal,True,ad62f313-8a8a-4ffa-ada2-b12b76288729
+302,200,The Rack,5,TSB,113,1997,black,2006-10-06,legal,True,696d1e25-5c25-4522-b085-90d49fe23a18
+303,180,Thran Dynamo,5,UDS,139,1997,black,1999-06-07,legal,True,3f0c9dee-fab5-4522-9821-343f84b0c8ab
+304,1,Tormod's Crypt,78,TSB,115,1997,black,2006-10-06,legal,True,901c4e55-d578-4c20-95fe-26985145de57
+305,26,Tsabo's Web,27,INV,317,1997,black,2000-10-02,legal,True,0dee69f8-cceb-41b9-a0ee-6b2ac9f4bad9
+306,72,Winter Orb,14,LEA,275,1993,black,1993-08-05,legal,True,9359f60c-9a27-4e53-b35b-964a121a6fba
+307,169,Zuran Orb,6,ICE,350,1993,black,1995-06-03,legal,True,3a9d1082-a862-45d4-9e5e-392e879fead6
+308,59,Adarkar Wastes,16,7ED,325★,1997,black,2001-04-11,legal,True,ae0e5ea0-46f5-4a6c-8fa7-f851c97cb075
+309,71,Ancient Tomb,14,TMP,315,1997,black,1997-10-14,legal,True,30e401e3-282b-4524-87e1-c6cd50cd6d00
+310,171,Barbarian Ring,6,ODY,313,1997,black,2001-10-01,legal,True,1809361e-ae1a-4c47-8464-e6496e94d962
+311,263,Barren Moor,4,ONS,312,1997,black,2002-10-07,legal,True,45be3811-a223-4c45-9b24-0317f2d53c60
+312,239,Battlefield Forge,4,APC,139,1997,black,2001-06-04,legal,True,a9c25e71-0140-48fe-8b9e-33b4b50c5c12
+313,332,Blasted Landscape,2,USG,319,1997,black,1998-10-12,legal,True,ac71d910-6c50-4894-8092-d39cbb7a83b4
+314,30,Bloodstained Mire,24,ONS,313,1997,black,2002-10-07,legal,True,68c72226-6f52-4322-8b14-18737293dfa0
+315,65,Brushland,15,7ED,326★,1997,black,2001-04-11,legal,True,3417c159-f524-42fe-93c4-f729cea41341
+316,76,Caves of Koilos,13,APC,140,1997,black,2001-06-04,legal,True,144dd08e-451e-4438-b572-7a138e1a15f3
+317,9,City of Brass,45,7ED,327★,1997,black,2001-04-11,legal,True,537af4fa-001c-4943-be6f-780d15b0584f
+318,94,City of Traitors,11,EXO,143,1997,black,1998-06-15,legal,True,a7a8b6b8-b95f-4014-b17a-a6d44d965995
+319,321,Coastal Tower,3,INV,321,1997,black,2000-10-02,legal,True,d115dbff-e35b-495f-a1e3-19651895927e
+320,205,Crosis's Catacombs,5,PLS,136,1997,black,2001-02-05,legal,True,7caad74f-c0d0-4eca-94be-b89a2c9a3980
+321,127,Darigaaz's Caldera,8,PLS,137,1997,black,2001-02-05,legal,True,752f6f0c-af30-4937-b4a7-48f493e007a0
+322,335,Drifting Meadow,2,USG,320,1997,black,1998-10-12,legal,True,a8f669f7-0b36-4c82-8e32-15314ec0c0c4
+323,150,Dromar's Cavern,7,PLS,138,1997,black,2001-02-05,legal,True,85f10cee-6a63-438e-a9df-6b902dd025b8
+324,53,Dust Bowl,17,MMQ,316,1997,black,1999-10-04,legal,True,75b03c30-c2b8-4207-b675-26c59c40a7e5
+325,137,Faerie Conclave,7,ULG,139,1997,black,1999-02-15,legal,True,ae3ede87-b026-4781-81ab-8652664f8e41
+326,33,Flooded Strand,22,ONS,316,1997,black,2002-10-07,legal,True,b4e3d844-d3b4-41d8-921d-c1cb3af343f8
+327,190,Gaea's Cradle,5,USG,321,1997,black,1998-10-12,legal,True,25b0b816-0583-44aa-9dc5-f3ff48993a51
+328,13,Gemstone Mine,38,WTH,164,1997,black,1997-06-09,legal,True,09507f7f-c58f-4f57-b878-b39811a5b619
+329,193,Ghitu Encampment,5,ULG,141,1997,black,1999-02-15,legal,True,bf09ecef-1e30-4206-9648-8fe5c8a71c71
+330,188,Grand Coliseum,5,ONS,319,1997,black,2002-10-07,legal,True,c2dc8061-a855-4a81-9eb7-350b355a9b3f
+331,58,Karplusan Forest,16,7ED,336★,1997,black,2001-04-11,legal,True,c388f490-ee8d-495b-b400-9f83916f0fed
+332,213,Kor Haven,5,NEM,141,1997,black,2000-02-14,legal,True,3d5529ca-5c20-4dfd-8595-96d6dfa6debe
+333,39,Llanowar Wastes,21,APC,141,1997,black,2001-06-04,legal,True,610b7cd5-5532-45a9-acfe-24a818034d1c
+334,7,Mishra's Factory,46,DMR,399,1997,black,2023-01-13,legal,True,e88a1690-111e-4e8f-a896-890e793e8a9f
+335,286,Mossfire Valley,3,ODY,321,1997,black,2001-10-01,legal,True,6b6c08ce-d01d-4ae6-81d3-149679e27e6a
+336,254,Phyrexian Tower,4,USG,322,1997,black,1998-10-12,legal,True,4f915cf0-6273-4896-bf24-fb0ec17b6096
+337,105,Polluted Delta,10,ONS,321,1997,black,2002-10-07,legal,True,0f7585c8-9e21-4eef-afc1-2852de23db2f
+338,349,Polluted Mire,2,USG,323,1997,black,1998-10-12,legal,True,cfe2c562-ac25-4395-a9f0-8b246c7954b6
+339,35,Reflecting Pool,22,TMP,322,1997,black,1997-10-14,legal,True,7b633ac2-bf98-42bd-8c26-8737a7d8edc7
+340,354,Remote Isle,2,USG,324,1997,black,1998-10-12,legal,True,e48d55ff-10d0-4d9b-9202-02ebb2137953
+341,38,Rishadan Port,21,MMQ,324,1997,black,1999-10-04,legal,True,477a1f53-5cdf-4b45-b584-2e36b31a3fdb
+342,143,Rith's Grove,7,PLS,141,1997,black,2001-02-05,legal,True,740fa25d-9c1f-44eb-9eb4-0dd514cb315a
+343,327,Secluded Steppe,3,ONS,324,1997,black,2002-10-07,legal,True,ea454280-f7f4-4315-bb46-b56050c02c97
+344,86,Shivan Reef,12,APC,142,1997,black,2001-06-04,legal,True,c3403143-2b4e-4408-b138-c856bbc1e9a5
+345,328,Skycloud Expanse,3,ODY,327,1997,black,2001-10-01,legal,True,c8c0da61-59c5-4206-83d9-c4676e169f01
+346,357,Slippery Karst,2,USG,327,1997,black,1998-10-12,legal,True,6d01a6a7-c006-4fce-a546-8138baef421b
+347,358,Smoldering Crater,2,USG,328,1997,black,1998-10-12,legal,True,e9940ce4-09d7-4e89-b456-e3126a83cfe1
+348,78,Sulfurous Springs,13,7ED,345★,1997,black,2001-04-11,legal,True,3531a023-b37c-472c-9697-8b2c018139c5
+349,288,Tainted Field,3,TOR,140,1997,black,2002-02-04,legal,True,75b5f0aa-1570-4064-ad20-aac7be8b2c9c
+350,210,Thawing Glaciers,5,ALL,144,1993,black,1996-06-10,legal,True,6411a8c6-010f-4863-a0fa-bbebe09d5c34
+351,51,Treetop Village,17,ULG,143,1997,black,1999-02-15,legal,True,02212bd8-0c0f-4e8e-99f1-a8477476c03a
+352,119,Treva's Ruins,9,PLS,143,1997,black,2001-02-05,legal,True,8bae2458-b54f-426a-ad40-13529a73c423
+353,64,Underground River,15,7ED,350★,1997,black,2001-04-11,legal,True,a8f22de9-7cdb-464f-9354-61c5aa858c7a
+354,74,Undiscovered Paradise,14,VIS,167,1997,black,1997-02-03,legal,True,5f6e8830-5e62-4945-8b73-60f0628d38e7
+355,260,Unholy Grotto,4,ONS,327,1997,black,2002-10-07,legal,True,52f464a9-586c-4cf3-894b-b407c9f4dcb8
+356,132,Volrath's Stronghold,8,STH,143,1997,black,1998-03-02,legal,True,43bf015b-152e-4d67-b773-e75fb2487a32
+357,8,Wasteland,46,TMP,330,1997,black,1997-10-14,legal,True,99ff731b-8399-40c8-b539-ba6ba5783771
+358,57,Windswept Heath,16,ONS,328,1997,black,2002-10-07,legal,True,7a7c5941-9c8a-4a40-9efb-a84f05c58e53
+359,19,Wooded Foothills,32,ONS,330,1997,black,2002-10-07,legal,True,cdad38f7-9dfa-4f1b-9fac-41ab2b253f53
+360,45,Yavimaya Coast,20,APC,143,1997,black,2001-06-04,legal,True,177ee102-d981-4fc3-9f09-9dd07755f22c

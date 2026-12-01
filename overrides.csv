@@ -1,0 +1,3 @@
+# Manual printing overrides. One row per card; give EITHER scryfall_id OR set + collector_number.
+# Example: Swords to Plowshares,,ice,54
+name,scryfall_id,set,collector_number

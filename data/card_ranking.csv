@@ -1,0 +1,739 @@
+rank,name,decks,deck_pct,total,main,side
+1,Tormod's Crypt,78,50.0,145,0,145
+2,Duress,67,42.9,245,207,38
+3,Engineered Plague,64,41.0,182,4,178
+4,Phyrexian Furnace,58,37.2,111,47,64
+5,Cabal Therapy,54,34.6,185,166,19
+6,Swords to Plowshares,47,30.1,182,172,10
+7,Mishra's Factory,46,29.5,169,169,0
+8,Wasteland,46,29.5,139,138,1
+9,City of Brass,45,28.8,137,137,0
+10,Naturalize,40,25.6,108,23,85
+11,Smother,40,25.6,81,56,25
+12,Dark Ritual,38,24.4,149,149,0
+13,Gemstone Mine,38,24.4,134,134,0
+14,Lightning Bolt,37,23.7,142,140,2
+15,Pyroblast,35,22.4,81,0,81
+16,Red Elemental Blast,35,22.4,74,0,74
+17,Powder Keg,34,21.8,70,41,29
+18,Diabolic Edict,33,21.2,45,35,10
+19,Wooded Foothills,32,20.5,105,105,0
+20,Call of the Herd,31,19.9,108,103,5
+21,Pyroclasm,31,19.9,69,7,62
+22,Cursed Scroll,31,19.9,58,46,12
+23,Withered Wretch,30,19.2,94,79,15
+24,Dystopia,28,17.9,73,0,73
+25,Disenchant,27,17.3,56,28,28
+26,Tsabo's Web,27,17.3,45,6,39
+27,Meddling Mage,26,16.7,100,74,26
+28,Sylvan Library,26,16.7,59,58,1
+29,Tranquil Domain,26,16.7,46,0,46
+30,Bloodstained Mire,24,15.4,80,80,0
+31,Snuff Out,24,15.4,44,24,20
+32,Counterspell,22,14.1,78,78,0
+33,Flooded Strand,22,14.1,75,75,0
+34,Gloom,22,14.1,58,0,58
+35,Reflecting Pool,22,14.1,54,54,0
+36,Seal of Cleansing,22,14.1,46,13,33
+37,Exalted Angel,21,13.5,74,70,4
+38,Rishadan Port,21,13.5,71,71,0
+39,Llanowar Wastes,21,13.5,67,67,0
+40,Ray of Revelation,21,13.5,37,6,31
+41,Perish,21,13.5,31,0,31
+42,Fire // Ice,20,12.8,55,55,0
+43,Mana Leak,20,12.8,55,55,0
+44,Annul,20,12.8,51,0,51
+45,Yavimaya Coast,20,12.8,51,51,0
+46,Graveborn Muse,20,12.8,36,34,2
+47,Grim Lavamancer,19,12.2,46,46,0
+48,Fact or Fiction,18,11.5,48,47,1
+49,Hydroblast,18,11.5,43,0,43
+50,Hypnotic Specter,17,10.9,67,67,0
+51,Treetop Village,17,10.9,51,51,0
+52,Skeletal Scrying,17,10.9,32,32,0
+53,Dust Bowl,17,10.9,24,21,3
+54,Birds of Paradise,16,10.3,62,62,0
+55,Ravenous Rats,16,10.3,61,60,1
+56,Lotus Petal,16,10.3,58,57,1
+57,Windswept Heath,16,10.3,48,48,0
+58,Karplusan Forest,16,10.3,45,45,0
+59,Adarkar Wastes,16,10.3,41,41,0
+60,Ravenous Baloth,16,10.3,40,30,10
+61,Blue Elemental Blast,16,10.3,38,0,38
+62,Circle of Protection: Red,16,10.3,25,0,25
+63,Vindicate,15,9.6,43,41,2
+64,Underground River,15,9.6,42,42,0
+65,Brushland,15,9.6,37,37,0
+66,Overload,15,9.6,32,0,32
+67,Earthquake,15,9.6,29,17,12
+68,Masticore,15,9.6,25,17,8
+69,Mogg Fanatic,14,9.0,52,51,1
+70,Wild Mongrel,14,9.0,51,51,0
+71,Ancient Tomb,14,9.0,43,43,0
+72,Winter Orb,14,9.0,39,32,7
+73,Aura of Silence,14,9.0,23,10,13
+74,Undiscovered Paradise,14,9.0,22,22,0
+75,Reanimate,13,8.3,44,42,2
+76,Caves of Koilos,13,8.3,39,39,0
+77,Rancor,13,8.3,36,36,0
+78,Sulfurous Springs,13,8.3,36,36,0
+79,Wrath of God,13,8.3,31,26,5
+80,Enlightened Tutor,13,8.3,23,14,9
+81,Warmth,13,8.3,19,0,19
+82,Haunting Echoes,13,8.3,17,2,15
+83,Mother of Runes,12,7.7,40,40,0
+84,Seal of Fire,12,7.7,38,37,1
+85,Terminate,12,7.7,37,35,2
+86,Shivan Reef,12,7.7,34,34,0
+87,Anarchy,12,7.7,20,0,20
+88,Accumulated Knowledge,11,7.1,44,44,0
+89,Sarcomancy,11,7.1,44,44,0
+90,Survival of the Fittest,11,7.1,42,42,0
+91,Impulse,11,7.1,39,39,0
+92,Incinerate,11,7.1,37,37,0
+93,Mox Diamond,11,7.1,35,35,0
+94,City of Traitors,11,7.1,34,34,0
+95,Pernicious Deed,11,7.1,32,25,7
+96,Phantom Nishoba,11,7.1,29,24,5
+97,Armageddon,11,7.1,26,15,11
+98,Decree of Justice,11,7.1,26,26,0
+99,Gaea's Blessing,11,7.1,22,16,6
+100,Sickening Dreams,11,7.1,20,14,6
+101,"Squee, Goblin Nabob",11,7.1,16,16,0
+102,Carnophage,10,6.4,40,40,0
+103,Rotlung Reanimator,10,6.4,39,39,0
+104,Blastoderm,10,6.4,36,36,0
+105,Polluted Delta,10,6.4,34,34,0
+106,Phyrexian Arena,10,6.4,21,18,3
+107,Spinning Darkness,10,6.4,16,2,14
+108,Plaguebearer,10,6.4,15,9,6
+109,Oath of Druids,9,5.8,35,12,23
+110,Basking Rootwalla,9,5.8,34,34,0
+111,Exhume,9,5.8,34,32,2
+112,Portent,9,5.8,32,32,0
+113,Black Vise,9,5.8,30,28,2
+114,Ensnaring Bridge,9,5.8,25,6,19
+115,Nantuko Shade,9,5.8,24,24,0
+116,Nevinyrral's Disk,9,5.8,23,17,6
+117,Compost,9,5.8,16,0,16
+118,Infest,9,5.8,14,0,14
+119,Treva's Ruins,9,5.8,10,10,0
+120,Putrid Imp,8,5.1,32,32,0
+121,Arrogant Wurm,8,5.1,27,27,0
+122,"Akroma, Angel of Wrath",8,5.1,23,22,1
+123,Innocent Blood,8,5.1,21,20,1
+124,Bad Moon,8,5.1,20,14,6
+125,Knight of Stromgald,8,5.1,18,15,3
+126,Cursed Totem,8,5.1,13,0,13
+127,Darigaaz's Caldera,8,5.1,13,13,0
+128,Contagion,8,5.1,10,3,7
+129,Anger,8,5.1,8,8,0
+130,Genesis,8,5.1,8,4,4
+131,Goblin Sharpshooter,8,5.1,8,4,4
+132,Volrath's Stronghold,8,5.1,8,7,1
+133,Gerrard's Verdict,7,4.5,28,28,0
+134,Tangle Wire,7,4.5,28,28,0
+135,Lightning Angel,7,4.5,26,24,2
+136,Shadowmage Infiltrator,7,4.5,25,25,0
+137,Faerie Conclave,7,4.5,17,17,0
+138,Miscalculation,7,4.5,15,11,4
+139,Rorix Bladewing,7,4.5,14,14,0
+140,Deranged Hermit,7,4.5,13,13,0
+141,Animate Dead,7,4.5,12,12,0
+142,Armadillo Cloak,7,4.5,12,4,8
+143,Rith's Grove,7,4.5,11,11,0
+144,Hull Breach,7,4.5,10,3,7
+145,Nantuko Vigilante,7,4.5,10,9,1
+146,Prohibit,7,4.5,10,10,0
+147,Sacred Ground,7,4.5,9,0,9
+148,Gilded Drake,7,4.5,8,5,3
+149,Chainer's Edict,7,4.5,7,5,2
+150,Dromar's Cavern,7,4.5,7,7,0
+151,Uktabi Orangutan,7,4.5,7,2,5
+152,Careful Study,6,3.8,24,24,0
+153,Wall of Blossoms,6,3.8,22,22,0
+154,Llanowar Elves,6,3.8,20,20,0
+155,Whipcorder,6,3.8,20,20,0
+156,Tempting Wurm,6,3.8,18,14,4
+157,Zombie Infestation,6,3.8,17,15,2
+158,Hidden Gibbons,6,3.8,16,0,16
+159,Life // Death,6,3.8,16,16,0
+160,Wall of Roots,6,3.8,16,14,2
+161,Firebolt,6,3.8,15,15,0
+162,Krosan Tusker,6,3.8,15,15,0
+163,Ramosian Sergeant,6,3.8,15,15,0
+164,Chain of Vapor,6,3.8,13,10,3
+165,Mogg Salvage,6,3.8,13,0,13
+166,Unearth,6,3.8,13,13,0
+167,Bane of the Living,6,3.8,12,11,1
+168,Pyrokinesis,6,3.8,12,2,10
+169,Zuran Orb,6,3.8,11,0,11
+170,Null Rod,6,3.8,10,0,10
+171,Barbarian Ring,6,3.8,9,9,0
+172,Crumble,6,3.8,9,0,9
+173,Drain Life,6,3.8,8,5,3
+174,Sphere of Law,6,3.8,8,0,8
+175,Wonder,6,3.8,6,6,0
+176,Goblin Piledriver,5,3.2,20,20,0
+177,Lord of the Undead,5,3.2,20,20,0
+178,Pillage,5,3.2,20,20,0
+179,Priest of Gix,5,3.2,20,20,0
+180,Thran Dynamo,5,3.2,20,20,0
+181,Tireless Tribe,5,3.2,20,20,0
+182,Cabal Archon,5,3.2,19,19,0
+183,Elvish Spirit Guide,5,3.2,19,19,0
+184,Fireblast,5,3.2,19,19,0
+185,Mind Stone,5,3.2,19,19,0
+186,Phyrexian Dreadnought,5,3.2,18,16,2
+187,Sphere of Resistance,5,3.2,17,16,1
+188,Grand Coliseum,5,3.2,16,16,0
+189,Phyrexian Negator,5,3.2,15,14,1
+190,Gaea's Cradle,5,3.2,14,14,0
+191,Smokestack,5,3.2,14,10,4
+192,Unmask,5,3.2,14,10,4
+193,Ghitu Encampment,5,3.2,13,13,0
+194,"Multani, Maro-Sorcerer",5,3.2,13,1,12
+195,Price of Progress,5,3.2,13,4,9
+196,Chill,5,3.2,12,0,12
+197,Misdirection,5,3.2,12,1,11
+198,Psychatog,5,3.2,12,12,0
+199,Sulfuric Vortex,5,3.2,12,12,0
+200,The Rack,5,3.2,12,12,0
+201,Black Knight,5,3.2,11,10,1
+202,Bottle Gnomes,5,3.2,11,1,10
+203,Prophetic Bolt,5,3.2,11,11,0
+204,Sylvan Safekeeper,5,3.2,11,5,6
+205,Crosis's Catacombs,5,3.2,10,10,0
+206,Foil,5,3.2,10,10,0
+207,Waterfront Bouncer,5,3.2,9,8,1
+208,Absolute Law,5,3.2,8,0,8
+209,Grinning Demon,5,3.2,8,8,0
+210,Thawing Glaciers,5,3.2,8,6,2
+211,Deep Analysis,5,3.2,7,6,1
+212,Cleansing Meditation,5,3.2,5,0,5
+213,Kor Haven,5,3.2,5,4,1
+214,Dark Supplicant,4,2.6,16,16,0
+215,Goblin Lackey,4,2.6,16,16,0
+216,Goblin Matron,4,2.6,16,16,0
+217,Goblin Ringleader,4,2.6,16,16,0
+218,Goblin Warchief,4,2.6,16,16,0
+219,Nether Spirit,4,2.6,16,16,0
+220,Gush,4,2.6,15,15,0
+221,Silver Knight,4,2.6,15,14,1
+222,Stone Rain,4,2.6,15,15,0
+223,Stormscape Apprentice,4,2.6,15,12,3
+224,Burning Wish,4,2.6,14,14,0
+225,Circular Logic,4,2.6,14,14,0
+226,Pyrostatic Pillar,4,2.6,14,10,4
+227,Wretched Anurid,4,2.6,14,14,0
+228,Quirion Ranger,4,2.6,13,13,0
+229,Shepherd of Rot,4,2.6,13,13,0
+230,Skittering Skirge,4,2.6,13,13,0
+231,Gempalm Polluter,4,2.6,12,12,0
+232,Merfolk Looter,4,2.6,12,12,0
+233,Stifle,4,2.6,12,11,1
+234,Weathered Wayfarer,4,2.6,12,12,0
+235,Contamination,4,2.6,11,11,0
+236,Daze,4,2.6,11,11,0
+237,Defense Grid,4,2.6,11,0,11
+238,Funeral Charm,4,2.6,11,11,0
+239,Battlefield Forge,4,2.6,10,10,0
+240,Gempalm Incinerator,4,2.6,10,10,0
+241,Ihsan's Shade,4,2.6,10,0,10
+242,Intuition,4,2.6,10,10,0
+243,Siege-Gang Commander,4,2.6,10,10,0
+244,Verdant Force,4,2.6,10,10,0
+245,Rejuvenation Chamber,4,2.6,9,0,9
+246,Firestorm,4,2.6,8,6,2
+247,Caller of the Claw,4,2.6,7,0,7
+248,"Karn, Silver Golem",4,2.6,7,7,0
+249,Replenish,4,2.6,7,5,2
+250,Shattering Pulse,4,2.6,7,0,7
+251,Death Grasp,4,2.6,6,4,2
+252,Diabolic Intent,4,2.6,6,6,0
+253,Living Death,4,2.6,6,6,0
+254,Phyrexian Tower,4,2.6,6,6,0
+255,Recurring Nightmare,4,2.6,6,6,0
+256,Mystic Snake,4,2.6,5,5,0
+257,Reprisal,4,2.6,5,0,5
+258,Silent Specter,4,2.6,5,3,2
+259,Teferi's Response,4,2.6,5,0,5
+260,Unholy Grotto,4,2.6,5,5,0
+261,Volcanic Spray,4,2.6,5,3,2
+262,Worship,4,2.6,5,1,4
+263,Barren Moor,4,2.6,4,4,0
+264,Capsize,4,2.6,4,4,0
+265,Decree of Pain,4,2.6,4,1,3
+266,Flash of Insight,4,2.6,4,4,0
+267,Goblin Tinkerer,4,2.6,4,4,0
+268,Hibernation,4,2.6,4,0,4
+269,Kaervek's Spite,4,2.6,4,4,0
+270,Krosan Reclamation,4,2.6,4,2,2
+271,Morphling,4,2.6,4,4,0
+272,Scion of Darkness,4,2.6,4,4,0
+273,Thornscape Battlemage,4,2.6,4,3,1
+274,Dauthi Slayer,3,1.9,12,12,0
+275,Patron Wizard,3,1.9,12,12,0
+276,Quirion Dryad,3,1.9,12,12,0
+277,Shallow Grave,3,1.9,12,10,2
+278,Vision Charm,3,1.9,12,12,0
+279,Chromatic Sphere,3,1.9,11,11,0
+280,Cloud of Faeries,3,1.9,11,11,0
+281,Eternal Dragon,3,1.9,11,11,0
+282,Petradon,3,1.9,11,11,0
+283,Savannah Lions,3,1.9,11,11,0
+284,Standstill,3,1.9,11,11,0
+285,Fyndhorn Elves,3,1.9,10,10,0
+286,Mossfire Valley,3,1.9,10,10,0
+287,Rampant Growth,3,1.9,10,10,0
+288,Tainted Field,3,1.9,10,10,0
+289,Academy Rector,3,1.9,9,9,0
+290,Glory,3,1.9,9,8,1
+291,Slice and Dice,3,1.9,9,9,0
+292,Soltari Champion,3,1.9,9,9,0
+293,Iridescent Angel,3,1.9,8,0,8
+294,Planar Void,3,1.9,8,0,8
+295,Abeyance,3,1.9,7,4,3
+296,Frantic Search,3,1.9,7,7,0
+297,Lat-Nam's Legacy,3,1.9,7,7,0
+298,Quiet Speculation,3,1.9,7,7,0
+299,Chain of Smog,3,1.9,6,6,0
+300,Future Sight,3,1.9,6,5,1
+301,Phyrexian Rager,3,1.9,6,6,0
+302,Renewed Faith,3,1.9,6,5,1
+303,Blazing Specter,3,1.9,5,5,0
+304,Desolation Angel,3,1.9,5,5,0
+305,Flametongue Kavu,3,1.9,5,5,0
+306,Icy Manipulator,3,1.9,5,5,0
+307,Orim's Chant,3,1.9,5,0,5
+308,Prismatic Strands,3,1.9,5,1,4
+309,Absorb,3,1.9,4,4,0
+310,Bone Shredder,3,1.9,4,3,1
+311,City of Solitude,3,1.9,4,1,3
+312,Crater Hellion,3,1.9,4,4,0
+313,Envelop,3,1.9,4,0,4
+314,Scour,3,1.9,4,0,4
+315,Serra Avatar,3,1.9,4,2,2
+316,Spiritual Focus,3,1.9,4,0,4
+317,Sutured Ghoul,3,1.9,4,2,2
+318,Urza's Rage,3,1.9,4,3,1
+319,Akroma's Vengeance,3,1.9,3,2,1
+320,Ascendant Evincar,3,1.9,3,3,0
+321,Coastal Tower,3,1.9,3,3,0
+322,Forbid,3,1.9,3,2,1
+323,Monk Realist,3,1.9,3,1,2
+324,Oath of Ghouls,3,1.9,3,3,0
+325,Presence of the Master,3,1.9,3,0,3
+326,Reya Dawnbringer,3,1.9,3,3,0
+327,Secluded Steppe,3,1.9,3,3,0
+328,Skycloud Expanse,3,1.9,3,3,0
+329,Visara the Dreadful,3,1.9,3,3,0
+330,Yavimaya Granger,3,1.9,3,3,0
+331,Avalanche Riders,2,1.3,8,8,0
+332,Blasted Landscape,2,1.3,8,8,0
+333,Covetous Dragon,2,1.3,8,8,0
+334,Drifting Djinn,2,1.3,8,8,0
+335,Drifting Meadow,2,1.3,8,8,0
+336,Drinker of Sorrow,2,1.3,8,8,0
+337,Femeref Enchantress,2,1.3,8,8,0
+338,Fire Diamond,2,1.3,8,8,0
+339,Fluctuator,2,1.3,8,8,0
+340,Goblin Welder,2,1.3,8,8,0
+341,Hermit Druid,2,1.3,8,8,0
+342,Jackal Pup,2,1.3,8,8,0
+343,Keeneye Aven,2,1.3,8,8,0
+344,Mesmeric Fiend,2,1.3,8,8,0
+345,Metalworker,2,1.3,8,8,0
+346,Multani's Acolyte,2,1.3,8,8,0
+347,Opt,2,1.3,8,8,0
+348,Pendrell Drake,2,1.3,8,8,0
+349,Polluted Mire,2,1.3,8,8,0
+350,Pox,2,1.3,8,8,0
+351,Primoc Escapee,2,1.3,8,8,0
+352,Rain of Tears,2,1.3,8,8,0
+353,Rancid Earth,2,1.3,8,8,0
+354,Remote Isle,2,1.3,8,8,0
+355,Sandbar Merfolk,2,1.3,8,8,0
+356,Sandbar Serpent,2,1.3,8,8,0
+357,Slippery Karst,2,1.3,8,8,0
+358,Smoldering Crater,2,1.3,8,8,0
+359,Terravore,2,1.3,8,8,0
+360,Wild Growth,2,1.3,8,8,0
+361,Wildfire,2,1.3,8,7,1
+362,Wirewood Symbiote,2,1.3,8,8,0
+363,Argothian Enchantress,2,1.3,7,7,0
+364,Auratog,2,1.3,7,7,0
+365,Ball Lightning,2,1.3,7,7,0
+366,Buried Alive,2,1.3,7,6,1
+367,Flame Rift,2,1.3,7,7,0
+368,Natural Order,2,1.3,7,7,0
+369,Opposition,2,1.3,7,7,0
+370,Priest of Titania,2,1.3,7,7,0
+371,"Rofellos, Llanowar Emissary",2,1.3,7,7,0
+372,Skyshroud Elite,2,1.3,7,7,0
+373,Worldly Tutor,2,1.3,7,7,0
+374,Bladewing the Risen,2,1.3,6,6,0
+375,Bottomless Pit,2,1.3,6,6,0
+376,Crystal Vein,2,1.3,6,6,0
+377,Dwarven Ruins,2,1.3,6,6,0
+378,Festering Goblin,2,1.3,6,6,0
+379,Glowrider,2,1.3,6,3,3
+380,Phantom Centaur,2,1.3,6,6,0
+381,Phyrexian Scuta,2,1.3,6,6,0
+382,River Boa,2,1.3,6,6,0
+383,Salt Marsh,2,1.3,6,6,0
+384,Soltari Priest,2,1.3,6,6,0
+385,Voidmage Prodigy,2,1.3,6,6,0
+386,Anurid Brushhopper,2,1.3,5,5,0
+387,Decimate,2,1.3,5,5,0
+388,Dromar's Charm,2,1.3,5,5,0
+389,Lavaborn Muse,2,1.3,5,5,0
+390,Lurking Skirge,2,1.3,5,2,3
+391,Mirari's Wake,2,1.3,5,5,0
+392,Patrol Hound,2,1.3,5,5,0
+393,Stronghold Gambit,2,1.3,5,0,5
+394,Tainted Wood,2,1.3,5,5,0
+395,Temporal Aperture,2,1.3,5,5,0
+396,Thran Quarry,2,1.3,5,5,0
+397,True Believer,2,1.3,5,0,5
+398,Abolish,2,1.3,4,0,4
+399,Absolute Grace,2,1.3,4,0,4
+400,Aphetto Grifter,2,1.3,4,4,0
+401,Arcane Laboratory,2,1.3,4,0,4
+402,Blood Oath,2,1.3,4,0,4
+403,Boomerang,2,1.3,4,4,0
+404,"Braids, Cabal Minion",2,1.3,4,4,0
+405,Brain Freeze,2,1.3,4,3,1
+406,Cataclysm,2,1.3,4,3,1
+407,Crumbling Sanctuary,2,1.3,4,0,4
+408,Decree of Silence,2,1.3,4,3,1
+409,Essence Flare,2,1.3,4,0,4
+410,Expunge,2,1.3,4,0,4
+411,Force Spike,2,1.3,4,4,0
+412,Gilded Light,2,1.3,4,0,4
+413,Hammer of Bogardan,2,1.3,4,4,0
+414,"Lin Sivvi, Defiant Hero",2,1.3,4,4,0
+415,Parallax Wave,2,1.3,4,2,2
+416,Phyrexian Processor,2,1.3,4,0,4
+417,Plague Spitter,2,1.3,4,4,0
+418,Quicksand,2,1.3,4,4,0
+419,Repulse,2,1.3,4,4,0
+420,Rotting Giant,2,1.3,4,4,0
+421,Shadow Guildmage,2,1.3,4,4,0
+422,Shard Phoenix,2,1.3,4,4,0
+423,Simoon,2,1.3,4,0,4
+424,Songs of the Damned,2,1.3,4,2,2
+425,Starstorm,2,1.3,4,4,0
+426,Terror,2,1.3,4,0,4
+427,Twilight's Call,2,1.3,4,0,4
+428,Xantid Swarm,2,1.3,4,1,3
+429,Yavimaya Elder,2,1.3,4,4,0
+430,Aquamoeba,2,1.3,3,3,0
+431,Blinding Angel,2,1.3,3,1,2
+432,Brawn,2,1.3,3,3,0
+433,Crop Rotation,2,1.3,3,3,0
+434,Flaring Pain,2,1.3,3,0,3
+435,Flickering Ward,2,1.3,3,3,0
+436,Grafted Skullcap,2,1.3,3,3,0
+437,Headhunter,2,1.3,3,3,0
+438,Jester's Cap,2,1.3,3,0,3
+439,Mishra's Helix,2,1.3,3,3,0
+440,Mystic Enforcer,2,1.3,3,2,1
+441,Roar of the Wurm,2,1.3,3,3,0
+442,Saprazzan Skerry,2,1.3,3,3,0
+443,Shadowblood Ridge,2,1.3,3,3,0
+444,Spawning Pool,2,1.3,3,3,0
+445,Stromgald Cabal,2,1.3,3,0,3
+446,Tainted Peak,2,1.3,3,3,0
+447,Undead Warchief,2,1.3,3,3,0
+448,Wellwisher,2,1.3,3,0,3
+449,Ancient Hydra,2,1.3,2,0,2
+450,Archaeological Dig,2,1.3,2,2,0
+451,Calming Verse,2,1.3,2,0,2
+452,Cephalid Coliseum,2,1.3,2,2,0
+453,Control Magic,2,1.3,2,2,0
+454,"Crosis, the Purger",2,1.3,2,2,0
+455,Disrupt,2,1.3,2,2,0
+456,Dragon Breath,2,1.3,2,2,0
+457,Druid Lyrist,2,1.3,2,1,1
+458,Form of the Dragon,2,1.3,2,1,1
+459,Goblin King,2,1.3,2,1,1
+460,Goblin Pyromancer,2,1.3,2,1,1
+461,Haunting Misery,2,1.3,2,2,0
+462,Humility,2,1.3,2,2,0
+463,Irrigation Ditch,2,1.3,2,2,0
+464,Lobotomy,2,1.3,2,0,2
+465,Meltdown,2,1.3,2,0,2
+466,Overmaster,2,1.3,2,0,2
+467,Patriarch's Bidding,2,1.3,2,1,1
+468,Penumbra Wurm,2,1.3,2,1,1
+469,Rainbow Efreet,2,1.3,2,2,0
+470,Reverent Silence,2,1.3,2,0,2
+471,Scavenger Folk,2,1.3,2,1,1
+472,"Silvos, Rogue Elemental",2,1.3,2,2,0
+473,Spike Feeder,2,1.3,2,1,1
+474,Spiritmonger,2,1.3,2,2,0
+475,Spore Frog,2,1.3,2,0,2
+476,Symbiotic Wurm,2,1.3,2,1,1
+477,Triskelion,2,1.3,2,2,0
+478,Undead Gladiator,2,1.3,2,2,0
+479,Arcane Denial,1,0.6,4,4,0
+480,Bounty of the Hunt,1,0.6,4,4,0
+481,Caltrops,1,0.6,4,0,4
+482,Cateran Summons,1,0.6,4,4,0
+483,Chatter of the Squirrel,1,0.6,4,4,0
+484,Coat of Arms,1,0.6,4,4,0
+485,Corpse Dance,1,0.6,4,4,0
+486,Dauthi Horror,1,0.6,4,4,0
+487,Didgeridoo,1,0.6,4,4,0
+488,Dragon Mage,1,0.6,4,4,0
+489,Erhnam Djinn,1,0.6,4,4,0
+490,Exploration,1,0.6,4,4,0
+491,Final Fortune,1,0.6,4,4,0
+492,Fires of Yavimaya,1,0.6,4,4,0
+493,Frenetic Efreet,1,0.6,4,4,0
+494,Funeral Pyre,1,0.6,4,0,4
+495,Giant Growth,1,0.6,4,4,0
+496,Greater Good,1,0.6,4,4,0
+497,Hapless Researcher,1,0.6,4,4,0
+498,Helm of Awakening,1,0.6,4,4,0
+499,Horn of Greed,1,0.6,4,4,0
+500,Howling Mine,1,0.6,4,4,0
+501,Kilnmouth Dragon,1,0.6,4,4,0
+502,Lava Dart,1,0.6,4,4,0
+503,Lion's Eye Diamond,1,0.6,4,4,0
+504,Lord of Atlantis,1,0.6,4,4,0
+505,Maggot Carrier,1,0.6,4,4,0
+506,Magnivore,1,0.6,4,4,0
+507,Meditate,1,0.6,4,4,0
+508,Merchant Scroll,1,0.6,4,4,0
+509,Minotaur Illusionist,1,0.6,4,4,0
+510,Nimble Mongoose,1,0.6,4,4,0
+511,Phyrexian Tyranny,1,0.6,4,4,0
+512,Propaganda,1,0.6,4,4,0
+513,Reef Shaman,1,0.6,4,4,0
+514,Sapphire Medallion,1,0.6,4,4,0
+515,Show and Tell,1,0.6,4,0,4
+516,Sleight of Hand,1,0.6,4,4,0
+517,Sneak Attack,1,0.6,4,4,0
+518,Summer Bloom,1,0.6,4,4,0
+519,"Tahngarth, Talruum Hero",1,0.6,4,4,0
+520,Tidal Warrior,1,0.6,4,4,0
+521,Tinker,1,0.6,4,4,0
+522,Tradewind Rider,1,0.6,4,4,0
+523,Unholy Strength,1,0.6,4,4,0
+524,Urza's Mine,1,0.6,4,4,0
+525,Urza's Power Plant,1,0.6,4,4,0
+526,Urza's Tower,1,0.6,4,4,0
+527,Veteran Explorer,1,0.6,4,4,0
+528,Vine Dryad,1,0.6,4,4,0
+529,Yavimaya Ants,1,0.6,4,4,0
+530,Aura Flux,1,0.6,3,0,3
+531,Battle Screech,1,0.6,3,3,0
+532,Bladewing's Thrall,1,0.6,3,3,0
+533,Briar Shield,1,0.6,3,3,0
+534,Cateran Persuader,1,0.6,3,3,0
+535,Cave-In,1,0.6,3,0,3
+536,Choking Sands,1,0.6,3,3,0
+537,Crusade,1,0.6,3,3,0
+538,Curfew,1,0.6,3,3,0
+539,Death Pit Offering,1,0.6,3,3,0
+540,Destructive Flow,1,0.6,3,3,0
+541,Devastating Dreams,1,0.6,3,3,0
+542,Ebony Charm,1,0.6,3,0,3
+543,Eladamri's Vineyard,1,0.6,3,3,0
+544,Emerald Charm,1,0.6,3,0,3
+545,Evasive Action,1,0.6,3,3,0
+546,Ghazbán Ogre,1,0.6,3,3,0
+547,Global Ruin,1,0.6,3,1,2
+548,Goblin Bombardment,1,0.6,3,3,0
+549,Goblin Patrol,1,0.6,3,3,0
+550,Guided Passage,1,0.6,3,3,0
+551,Hatred,1,0.6,3,3,0
+552,Hystrodon,1,0.6,3,3,0
+553,Krovikan Horror,1,0.6,3,3,0
+554,Legacy's Allure,1,0.6,3,0,3
+555,Memory Lapse,1,0.6,3,3,0
+556,Mtenda Lion,1,0.6,3,3,0
+557,Nova Cleric,1,0.6,3,3,0
+558,Orcish Lumberjack,1,0.6,3,3,0
+559,Raging Goblin,1,0.6,3,3,0
+560,Rampart Crawler,1,0.6,3,3,0
+561,Rogue Elephant,1,0.6,3,3,0
+562,Rootwater Thief,1,0.6,3,3,0
+563,Seal of Strength,1,0.6,3,3,0
+564,Snap,1,0.6,3,3,0
+565,Teroh's Faithful,1,0.6,3,0,3
+566,Thought Lash,1,0.6,3,3,0
+567,Tinder Wall,1,0.6,3,3,0
+568,Tithe,1,0.6,3,3,0
+569,Treetop Scout,1,0.6,3,3,0
+570,Twisted Abomination,1,0.6,3,3,0
+571,Vintara Snapper,1,0.6,3,3,0
+572,Wax // Wane,1,0.6,3,3,0
+573,Werebear,1,0.6,3,3,0
+574,Whirlpool Warrior,1,0.6,3,3,0
+575,Windborn Muse,1,0.6,3,0,3
+576,Zombie Master,1,0.6,3,0,3
+577,About Face,1,0.6,2,2,0
+578,Arcanis the Omnipotent,1,0.6,2,2,0
+579,Backlash,1,0.6,2,0,2
+580,Blistering Firecat,1,0.6,2,2,0
+581,Chance Encounter,1,0.6,2,2,0
+582,Chimeric Idol,1,0.6,2,2,0
+583,Clear,1,0.6,2,0,2
+584,Collapsing Borders,1,0.6,2,0,2
+585,Crimson Acolyte,1,0.6,2,0,2
+586,Dark Suspicions,1,0.6,2,0,2
+587,Dark Triumph,1,0.6,2,2,0
+588,Defiant Falcon,1,0.6,2,2,0
+589,Dwarven Miner,1,0.6,2,0,2
+590,Fire Covenant,1,0.6,2,2,0
+591,Fledgling Dragon,1,0.6,2,2,0
+592,Fling,1,0.6,2,2,0
+593,Glacial Chasm,1,0.6,2,2,0
+594,Goblin Goon,1,0.6,2,1,1
+595,Hecatomb,1,0.6,2,0,2
+596,Hickory Woodlot,1,0.6,2,2,0
+597,Horned Kavu,1,0.6,2,2,0
+598,Kaervek's Torch,1,0.6,2,2,0
+599,Karmic Justice,1,0.6,2,0,2
+600,Lim-Dûl's Vault,1,0.6,2,2,0
+601,Mind Over Matter,1,0.6,2,2,0
+602,Mobilization,1,0.6,2,2,0
+603,Mogg Flunkies,1,0.6,2,2,0
+604,Mutilate,1,0.6,2,2,0
+605,Nameless One,1,0.6,2,2,0
+606,Nantuko Cultivator,1,0.6,2,2,0
+607,Paralyze,1,0.6,2,0,2
+608,Peek,1,0.6,2,2,0
+609,Radiant's Dragoons,1,0.6,2,0,2
+610,Ramosian Lieutenant,1,0.6,2,2,0
+611,Rhystic Lightning,1,0.6,2,2,0
+612,Rhystic Syphon,1,0.6,2,0,2
+613,Rootwater Hunter,1,0.6,2,0,2
+614,Scroll Rack,1,0.6,2,2,0
+615,Seedtime,1,0.6,2,0,2
+616,Seismic Assault,1,0.6,2,2,0
+617,Shield Sphere,1,0.6,2,2,0
+618,Shivan Dragon,1,0.6,2,2,0
+619,Skirk Prospector,1,0.6,2,2,0
+620,Soul Rend,1,0.6,2,0,2
+621,Spirit Link,1,0.6,2,0,2
+622,Strength of Lunacy,1,0.6,2,2,0
+623,Teferi's Isle,1,0.6,2,2,0
+624,Tethered Griffin,1,0.6,2,2,0
+625,Thunderscape Battlemage,1,0.6,2,2,0
+626,Treachery,1,0.6,2,2,0
+627,Vebulid,1,0.6,2,2,0
+628,Wash Out,1,0.6,2,0,2
+629,Wheel and Deal,1,0.6,2,2,0
+630,Wing Snare,1,0.6,2,0,2
+631,Words of War,1,0.6,2,2,0
+632,Acorn Harvest,1,0.6,1,0,1
+633,Allied Strategies,1,0.6,1,1,0
+634,Altar of Dementia,1,0.6,1,1,0
+635,Ancestor's Chosen,1,0.6,1,0,1
+636,Ancestral Knowledge,1,0.6,1,1,0
+637,Arenson's Aura,1,0.6,1,0,1
+638,Aura Shards,1,0.6,1,0,1
+639,Avatar of Woe,1,0.6,1,1,0
+640,Blood Moon,1,0.6,1,0,1
+641,Butcher Orgg,1,0.6,1,1,0
+642,Cabal Coffers,1,0.6,1,1,0
+643,Cabal Pit,1,0.6,1,1,0
+644,Clickslither,1,0.6,1,1,0
+645,Coffin Purge,1,0.6,1,0,1
+646,Collective Restraint,1,0.6,1,1,0
+647,Complicate,1,0.6,1,1,0
+648,Concordant Crossroads,1,0.6,1,1,0
+649,Contested Cliffs,1,0.6,1,1,0
+650,Corrupt,1,0.6,1,1,0
+651,Crash,1,0.6,1,0,1
+652,Crypt Angel,1,0.6,1,1,0
+653,Cunning Wish,1,0.6,1,1,0
+654,Dance of the Dead,1,0.6,1,1,0
+655,"Darigaaz, the Igniter",1,0.6,1,1,0
+656,Decree of Annihilation,1,0.6,1,0,1
+657,Defiant Vanguard,1,0.6,1,1,0
+658,Dragon Tyrant,1,0.6,1,1,0
+659,Dralnu's Crusade,1,0.6,1,0,1
+660,Dwell on the Past,1,0.6,1,0,1
+661,Elvish Aberration,1,0.6,1,1,0
+662,Elvish Champion,1,0.6,1,1,0
+663,Enchantress's Presence,1,0.6,1,1,0
+664,Energy Vortex,1,0.6,1,1,0
+665,Ensnare,1,0.6,1,1,0
+666,Eradicate,1,0.6,1,0,1
+667,Fallen Angel,1,0.6,1,1,0
+668,Gamble,1,0.6,1,1,0
+669,Ghitu Slinger,1,0.6,1,1,0
+670,Gigapede,1,0.6,1,0,1
+671,Goblin Legionnaire,1,0.6,1,1,0
+672,Goblin Vandal,1,0.6,1,0,1
+673,Gorilla Shaman,1,0.6,1,0,1
+674,Grave Pact,1,0.6,1,0,1
+675,Grave Servitude,1,0.6,1,1,0
+676,Grizzly Fate,1,0.6,1,1,0
+677,Harmonic Convergence,1,0.6,1,0,1
+678,Heart of Ramos,1,0.6,1,1,0
+679,Hurkyl's Recall,1,0.6,1,0,1
+680,Icequake,1,0.6,1,1,0
+681,Intrepid Hero,1,0.6,1,1,0
+682,Jeweled Torque,1,0.6,1,0,1
+683,Jinxed Idol,1,0.6,1,1,0
+684,Kjeldoran Outpost,1,0.6,1,1,0
+685,Lake of the Dead,1,0.6,1,1,0
+686,Last Rites,1,0.6,1,0,1
+687,Legacy Weapon,1,0.6,1,1,0
+688,Mana Short,1,0.6,1,0,1
+689,Mogg Maniac,1,0.6,1,1,0
+690,Monk Idealist,1,0.6,1,0,1
+691,Nicol Bolas,1,0.6,1,1,0
+692,Nightmare,1,0.6,1,1,0
+693,Nightwind Glider,1,0.6,1,1,0
+694,Nostalgic Dreams,1,0.6,1,1,0
+695,Noxious Ghoul,1,0.6,1,0,1
+696,Null Brooch,1,0.6,1,1,0
+697,Orcish Librarian,1,0.6,1,1,0
+698,Orcish Settlers,1,0.6,1,1,0
+699,Orgg,1,0.6,1,1,0
+700,Overgrown Estate,1,0.6,1,0,1
+701,Pandemonium,1,0.6,1,1,0
+702,Peat Bog,1,0.6,1,1,0
+703,Phyrexian Colossus,1,0.6,1,1,0
+704,Phyrexian Devourer,1,0.6,1,1,0
+705,Phyrexian Plaguelord,1,0.6,1,1,0
+706,Pouncing Jaguar,1,0.6,1,1,0
+707,Primitive Justice,1,0.6,1,0,1
+708,Prosperity,1,0.6,1,0,1
+709,Rapid Decay,1,0.6,1,0,1
+710,Rathi Assassin,1,0.6,1,1,0
+711,"Reveka, Wizard Savant",1,0.6,1,1,0
+712,Rushing River,1,0.6,1,0,1
+713,Sadistic Hypnotist,1,0.6,1,1,0
+714,Saproling Burst,1,0.6,1,1,0
+715,Scrap,1,0.6,1,0,1
+716,Seal of Doom,1,0.6,1,1,0
+717,Seal of Removal,1,0.6,1,1,0
+718,Sheltered Valley,1,0.6,1,1,0
+719,Shivan Wurm,1,0.6,1,1,0
+720,Skulking Fugitive,1,0.6,1,1,0
+721,Skyshroud Poacher,1,0.6,1,1,0
+722,Soldevi Digger,1,0.6,1,1,0
+723,Solitary Confinement,1,0.6,1,1,0
+724,Sparksmith,1,0.6,1,1,0
+725,Steadfast Guard,1,0.6,1,1,0
+726,Sterling Grove,1,0.6,1,1,0
+727,Stitch Together,1,0.6,1,0,1
+728,Tarnished Citadel,1,0.6,1,1,0
+729,Thermal Glider,1,0.6,1,1,0
+730,Thopter Squadron,1,0.6,1,1,0
+731,Trade Routes,1,0.6,1,1,0
+732,Tranquil Grove,1,0.6,1,0,1
+733,Tsabo's Decree,1,0.6,1,0,1
+734,Vendetta,1,0.6,1,0,1
+735,Willbender,1,0.6,1,1,0
+736,Words of Wind,1,0.6,1,1,0
+737,Words of Wisdom,1,0.6,1,1,0
+738,Yavimaya Hollow,1,0.6,1,1,0
