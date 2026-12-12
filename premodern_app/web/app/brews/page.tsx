@@ -4,7 +4,6 @@ import { CardImage, DeckTable, Pips, plural } from "@/components/ui";
 import { getBrews, getDecks } from "@/lib/data";
 import { archetypeStats, closest, isLand, pct } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Brews" };
 
 export default function Page() {

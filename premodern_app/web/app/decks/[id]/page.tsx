@@ -4,7 +4,7 @@ import { CopyDeck, DeckGallery, ManaCurve, total } from "@/components/deck";
 import { archHref, Facts, Pips } from "@/components/ui";
 import { getDecks } from "@/lib/data";
 
-export const dynamic = "force-dynamic";
+export const generateStaticParams = () => getDecks().map((d) => ({ id: d.id }));
 type Props = { params: Promise<{ id: string }> };
 const find = async (p: Props["params"]) => { const { id } = await p; return getDecks().find((d) => d.id === id); };
 

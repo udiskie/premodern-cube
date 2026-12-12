@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useBookmarks, type Bookmark } from "@/lib/bookmarks";
 import type { SpoilerCard, SpoilerSet } from "@/lib/spoiler";
+import { BASE, STATIC } from "@/lib/env";
 
 const GAP = 14, HEAD = 72, BAR = 64, SCROLL_KEY = "spoiler-scroll";
 
@@ -26,7 +27,7 @@ function SetSection({ set, grid, view, marks, toggle }: { set: Placed; grid: Gri
   useEffect(() => {
     const ctl = new AbortController();
     setFailed(false);
-    fetch(`/api/spoiler/${set.code}`, { signal: ctl.signal })
+    fetch(`${BASE}/api/spoiler/${set.code}`, { signal: ctl.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then(setCards)
       .catch(() => { if (!ctl.signal.aborted) setFailed(true); });
@@ -44,7 +45,7 @@ function SetSection({ set, grid, view, marks, toggle }: { set: Placed; grid: Gri
     cells.push(
       <div key={i} className="cell" style={style}>
         {card && <>
-          <Link className="mtg" href={`/cards/${card.slug}`} prefetch={false}><img src={`/card-img/${card.image}`} alt={card.name} decoding="async" /></Link>
+          <Link className="mtg" href={`/cards/${card.slug}`} prefetch={false}><img src={card.src} alt={card.name} decoding="async" /></Link>
           <button type="button" className="mark-btn" aria-pressed={on} aria-label={`Mark ${card.name}`} onClick={() => toggle(card)}><BookmarkIcon on={on} /></button>
         </>}
       </div>,
@@ -88,10 +89,10 @@ function SaveDialog({ marks, toggle, clear, onClose }: Marks & { onClose: () => 
         <ul>{list.map((b) => (
           <li key={b.slug}><Link href={`/cards/${b.slug}`} prefetch={false}>{b.name}</Link><button type="button" aria-label={`Remove ${b.name}`} onClick={() => toggle(b)}>Remove</button></li>
         ))}</ul>
-        <form onSubmit={(e) => { e.preventDefault(); void save(false); }}>
+        {!STATIC && <form onSubmit={(e) => { e.preventDefault(); void save(false); }}>
           <label>Collection name<input value={name} maxLength={80} required autoFocus onChange={(e) => { setName(e.target.value); setState({}); }} /></label>
           <button type="submit" className="primary" disabled={state.busy}>{state.busy ? "Saving" : "Save collection"}</button>
-        </form>
+        </form>}
       </> : <p className="sub">Use the bookmark on any card to mark it.</p>}
       <div role="status">
         {state.saved && <p>{state.saved}</p>}
@@ -187,7 +188,7 @@ export function Spoiler({ sets }: { sets: SpoilerSet[] }) {
           <select aria-label="Jump to set" value={current?.code} onChange={(e) => jump(e.target.value)}>
             {sets.map((s) => <option key={s.code} value={s.code}>{s.name} ({s.released.slice(0, 4)})</option>)}
           </select>
-          <button type="button" onClick={() => setOpen(true)}>Save marked ({bm.marks.size})</button>
+          <button type="button" onClick={() => setOpen(true)}>{STATIC ? "Marked" : "Save marked"} ({bm.marks.size})</button>
           {bm.error && <span role="alert">{bm.error}</span>}
         </div>
         <div ref={box} className="canvas" style={{ height: width ? total : "100vh" }}>

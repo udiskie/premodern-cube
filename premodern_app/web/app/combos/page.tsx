@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { archHref, CardImage, FilterBar, plural } from "@/components/ui";
 import { getCards, getDecks, slugify } from "@/lib/data";
+import { STATIC } from "@/lib/env";
 import { applyFilters, qs, readFilters, type Search } from "@/lib/filters";
 import { comboStats, packages, pct, topFamilies } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Combos" };
 
 export default async function Page({ searchParams }: { searchParams: Promise<Search> }) {
-  const f = readFilters(await searchParams);
+  const f = readFilters(STATIC ? {} : await searchParams);
   const decks = applyFilters(getDecks(), f);
   const { bySlug } = getCards();
   const combos = comboStats(decks);

@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { archHref, Bars, CardImage, CardLink, Facts, FilterBar, MonthColumns, monthLabel, niceMax, plural } from "@/components/ui";
 import { getDecks } from "@/lib/data";
+import { STATIC } from "@/lib/env";
 import { applyFilters, one, qs, readFilters, type Search } from "@/lib/filters";
 import { archetypeStats, cardStats, eventCount, isBasic, isLand, MIN_MONTH_DECKS, months, movers, pct } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
 
 const MIN_WIN_DECKS = 10;
 
 export default async function Page({ searchParams }: { searchParams: Promise<Search> }) {
-  const s = await searchParams;
+  const s: Search = STATIC ? {} : await searchParams;
   const f = readFilters(s);
   const board = one(s.board) === "side" ? "side" : "main";
   const lands = one(s.lands) === "no" ? "no" : "all";

@@ -2,10 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CardImage, CardLink, DeckTable, Facts, FilterBar, MonthColumns, niceMax, plural } from "@/components/ui";
 import { getDecks, slugify } from "@/lib/data";
+import { STATIC } from "@/lib/env";
 import { applyFilters, qs, readFilters, type Search } from "@/lib/filters";
 import { cardStats, groupBy, isBasic, months, pct, winRate } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
+export const generateStaticParams = () => [...new Set(getDecks().map((d) => slugify(d.family)))].map((slug) => ({ slug }));
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<Search> };
 
 export async function generateMetadata({ params }: Props) {
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params, searchParams }: Props) {
   const { slug } = await params;
-  const f = readFilters(await searchParams);
+  const f = readFilters(STATIC ? {} : await searchParams);
   const name = getDecks().find((d) => slugify(d.family) === slug)?.family;
   if (!name) notFound();
   const all = applyFilters(getDecks(), f);
@@ -51,8 +52,8 @@ export default async function Page({ params, searchParams }: Props) {
         <p className="sub">Basic lands excluded. Based on {plural(decks.length, "deck")}.</p>
         <div className="gallery">{main.slice(0, 32).map((c) => <CardImage key={c.card.slug} card={c.card} caption={`${pct(c.share)}, ${c.avg.toFixed(1)} copies`} />)}</div>
       </section>
-      <section><h2>Decks</h2><DeckTable decks={decks.slice(0, 25)} />
-        {decks.length > 25 && <p><Link href={`/decks${qs(f, { q: name })}`}>Show all {decks.length} decks</Link></p>}</section>
+      <section><h2>Decks</h2><DeckTable decks={STATIC ? decks : decks.slice(0, 25)} />
+        {!STATIC && decks.length > 25 && <p><Link href={`/decks${qs(f, { q: name })}`}>Show all {decks.length} decks</Link></p>}</section>
     </>
   );
 }

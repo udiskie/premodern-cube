@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import { archHref, Bars, CardImage, DeckTable, Facts, imgUrl } from "@/components/ui";
 import { getCards, getDecks } from "@/lib/data";
 import { qs } from "@/lib/filters";
+import { STATIC } from "@/lib/env";
 import { archetypeStats, cardStats, isBasic, pct } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
+export const generateStaticParams = () => [...getCards().bySlug.keys()].map((slug) => ({ slug }));
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
@@ -41,8 +42,8 @@ export default async function Page({ params }: Props) {
         </section>}
         {partners.length > 0 && <section><h2>Played alongside</h2>
           <div className="gallery">{partners.map((c) => <CardImage key={c.card.slug} card={c.card} caption={`in ${pct(c.share)} of these decks`} />)}</div></section>}
-        <section><h2>Latest decks</h2><DeckTable decks={either.slice(0, 15)} />
-          {either.length > 15 && <p><Link href={`/decks${qs({ range: "all", site: "all", finish: "all" }, { card: card.name })}`}>Show all decks</Link></p>}</section>
+        <section><h2>Latest decks</h2><DeckTable decks={STATIC ? either : either.slice(0, 15)} />
+          {!STATIC && either.length > 15 && <p><Link href={`/decks${qs({ range: "all", site: "all", finish: "all" }, { card: card.name })}`}>Show all decks</Link></p>}</section>
       </>}
     </>
   );

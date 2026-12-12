@@ -14,7 +14,7 @@ export const COLLECTION_DIR = path.join(DATALAKE, "collection");
 const NOT_SETS = new Set(["decks", "brews", "collection"]);
 export const IMAGES_DIR = path.join(APP_ROOT, "card_imgs");
 
-export type Printing = { set: string; setName: string; released: string; image: string; gatherer: string; scryfall: string; number: string; /** Relative to the datalake. */ path: string };
+export type Printing = { set: string; setName: string; released: string; image: string; scryfallId: string; gatherer: string; scryfall: string; number: string; /** Relative to the datalake. */ path: string };
 export type Card = {
   slug: string; name: string; type: string; manaCost: string; manaValue: number; colors: string[];
   banned: boolean; text: string; printings: Printing[];
@@ -75,7 +75,7 @@ function loadCards(): CardDb {
         }
         card.printings.push({
           set: meta.set, setName: meta.set_name, released: meta.released_at, number: meta.collector_number,
-          image: path.basename(meta.image ?? ""), gatherer: meta.gatherer, scryfall: meta.scryfall, path: `${set}/${color}/${f}`,
+          image: path.basename(meta.image ?? ""), scryfallId: meta.scryfall_id ?? "", gatherer: meta.gatherer, scryfall: meta.scryfall, path: `${set}/${color}/${f}`,
         });
         byPath.set(`${set}/${color}/${f}`, card);
       }

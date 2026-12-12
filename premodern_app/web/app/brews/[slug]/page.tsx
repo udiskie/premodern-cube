@@ -6,7 +6,7 @@ import { archHref, CardImage, Facts, Pips } from "@/components/ui";
 import { getBrews, getDecks } from "@/lib/data";
 import { closest, pct } from "@/lib/stats";
 
-export const dynamic = "force-dynamic";
+export const generateStaticParams = () => getBrews().map((b) => ({ slug: b.slug }));
 type Props = { params: Promise<{ slug: string }> };
 const find = async (p: Props["params"]) => { const { slug } = await p; return getBrews().find((b) => b.slug === slug); };
 

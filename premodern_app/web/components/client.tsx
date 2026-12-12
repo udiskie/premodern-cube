@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
+import { STATIC } from "@/lib/env";
 
 /** One tooltip for the whole app: any element with data-tip (text) or data-img (card image) gets it. */
 export function Tooltip() {
@@ -65,6 +66,11 @@ export function CopyButton({ text }: { text: string }) {
 
 /** Asks the server to build the brew's proxy PDF (main deck, sideboard, testing pool), then downloads it. */
 export function ProxyButton({ slug, cards }: { slug: string; cards: number }) {
+  if (STATIC) return null;
+  return <ProxyButtonInner slug={slug} cards={cards} />;
+}
+
+function ProxyButtonInner({ slug, cards }: { slug: string; cards: number }) {
   const [state, setState] = useState<{ busy: boolean; error?: string }>({ busy: false });
   const make = async () => {
     setState({ busy: true });

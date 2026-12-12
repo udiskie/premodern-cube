@@ -4,8 +4,9 @@ import { FINISHES, RANGES, SITES, type Filters } from "@/lib/filters";
 import { slugify } from "@/lib/data";
 import { pct, type Month } from "@/lib/stats";
 import { AutoForm } from "./client";
+import { cardSrc, STATIC } from "@/lib/env";
 
-export const imgUrl = (c: Card) => `/card-img/${c.printings[0].image}`;
+export const imgUrl = (c: Card) => cardSrc(c.printings[0].image, c.printings[0].scryfallId);
 export const archHref = (name: string) => `/archetypes/${slugify(name)}`;
 export const plural = (n: number, word: string) => `${n.toLocaleString("en")} ${word}${n === 1 ? "" : "s"}`;
 export const monthLabel = (key: string) =>
@@ -20,6 +21,7 @@ function Select({ name, label, value, options }: { name: string; label: string; 
 }
 
 export function FilterBar({ f, action, children }: { f: Filters; action: string; children?: React.ReactNode }) {
+  if (STATIC) return null; // no server to apply filters on the static site
   return (
     <AutoForm action={action}>
       <Select name="range" label="Dates" value={f.range} options={RANGES} />
