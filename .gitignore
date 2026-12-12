@@ -5,3 +5,5 @@ cache/
 output/
 *.part
 *.log
+premodern_app/card_imgs/
+.env*

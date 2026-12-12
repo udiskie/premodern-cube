@@ -2,6 +2,7 @@
 import argparse
 import csv
 import sys
+from pathlib import Path
 
 from . import config
 from .images import download_all, prepare
@@ -30,13 +31,19 @@ def main(argv=None) -> int:
     ap.add_argument("--refresh-listing", action="store_true",
                     help="re-download the /decks listing to pick up new decks (deck pages stay cached)")
     ap.add_argument("--output", default=None, help="output PDF path")
+    ap.add_argument("--preview", action="store_true", help="also save a PNG preview of sheet 1 next to each PDF")
     ap.add_argument("--lands", action="store_true",
                     help="instead of the cube, print every basic-land artwork from the Premodern editions (output/lands.pdf)")
     ap.add_argument("--premodernmagic-decks", action="store_true",
                     help="one PDF per decklist on premodernmagic.com/decks, with a decklist card first (output/decks/)")
+    ap.add_argument("--brew", metavar="FILE", default=None,
+                    help="one PDF for a brew from premodern_app/datalake/brews/: main deck, sideboard, then testing pool (output/brews/)")
     args = ap.parse_args(argv)
     config.ensure_dirs()
 
+    if args.brew:
+        from .brew import build_brew
+        return build_brew(Path(args.brew), paper=args.paper, gap_mm=args.gap_mm, lossless=args.lossless, pages=args.pages)
     if args.lands:
         return build_lands(args)
     if args.premodernmagic_decks:
@@ -87,7 +94,7 @@ def main(argv=None) -> int:
                    title=f"Premodern proxy cube ({len(prepared)} cards)")
     print(f"[pdf] wrote {out} ({out.stat().st_size / 1e6:.1f} MB)")
 
-    ok = verify(out, args.paper, out.with_name(out.stem + "_page1.png"))
+    ok = verify(out, args.paper, out.with_name(out.stem + "_page1.png") if args.preview else None)
 
     print("\n=== Summary ===")
     print(f"Decks scraped:      {len(decks)}")
@@ -119,7 +126,7 @@ def build_lands(args) -> int:
     out = config.OUTPUT / (args.output or ("lands.pdf" if args.paper == "tabloid" else f"lands_{args.paper}.pdf"))
     sheets = build(images, out, paper=args.paper, gap_mm=args.gap_mm, title=f"Premodern basic lands ({len(cards)} artworks)")
     print(f"[pdf] wrote {out} ({out.stat().st_size / 1e6:.1f} MB)")
-    ok = verify(out, args.paper, out.with_name(out.stem + "_page1.png"))
+    ok = verify(out, args.paper, out.with_name(out.stem + "_page1.png") if args.preview else None)
 
     print("\n=== Summary ===")
     print(f"Basic-land artworks: {len(cards)} (list in data/lands.csv)")
@@ -178,7 +185,7 @@ def build_premodernmagic_decks(args) -> int:
         sheets = build(items, out, paper=args.paper, gap_mm=args.gap_mm, title=f"{d['name']} (Premodern)")
         print(f"[deck] {d['name']}: {len(cards)} cards + decklist → {out.name}, {sheets} sheets"
               + (f" — MISSING: {', '.join(missing)}" if missing else ""))
-        all_ok &= verify(out, args.paper, out.with_name(out.stem + "_page1.png")) and not missing
+        all_ok &= verify(out, args.paper, out.with_name(out.stem + "_page1.png") if args.preview else None) and not missing
 
     print("\n=== Summary ===")
     print(f"Decks:            {len(decks)} (PDFs and .txt lists in {pmm.DECKS_DIR})")

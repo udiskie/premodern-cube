@@ -18,18 +18,19 @@ python3 -m venv .venv          # on Debian/Ubuntu: apt install python3-venv, or 
 .venv/bin/python -m premodern_cube --count 360 --paper tabloid
 ```
 
-Output: `output/premodern_cube_tabloid.pdf`, plus `output/premodern_cube_tabloid_page1.png` (a preview of sheet 1).
+Output: `output/premodern_cube_tabloid.pdf`
 
-| Option | Default | Meaning |
-|---|---|---|
-| `--count N` | 360 | cards in the cube |
-| `--paper tabloid\|letter\|a4` | tabloid | tabloid = 17×11 in, 6×3 cards; letter/a4 = 3×3 cards (test prints) |
-| `--gap-mm X` | 0 | space between cards; at 0 one straight cut serves two cards |
-| `--order color\|rank` | color | W, U, B, R, G, multicolour, colourless, lands (then by name), or by popularity |
-| `--no-include-sideboard` | (sideboards counted) | rank on mainboards only |
-| `--pages N` | all | only output the first N sheets |
-| `--lossless` | off | embed PNGs instead of quality-95 JPEGs (same 745×1040 px, ~4× larger PDF) |
-| `--refresh-listing` | off | re-fetch the /decks list to pick up new decklists |
+| Option                        | Default              | Meaning                                                                        |
+| ----------------------------- | -------------------- | ------------------------------------------------------------------------------ |
+| `--count N`                   | 360                  | cards in the cube                                                              |
+| `--paper tabloid\|letter\|a4` | tabloid              | tabloid = 17×11 in, 6×3 cards; letter/a4 = 3×3 cards (test prints)             |
+| `--gap-mm X`                  | 0                    | space between cards; at 0 one straight cut serves two cards                    |
+| `--order color\|rank`         | color                | W, U, B, R, G, multicolour, colourless, lands (then by name), or by popularity |
+| `--no-include-sideboard`      | (sideboards counted) | rank on mainboards only                                                        |
+| `--pages N`                   | all                  | only output the first N sheets                                                 |
+| `--lossless`                  | off                  | embed PNGs instead of quality-95 JPEGs (same 745×1040 px, ~4× larger PDF)      |
+| `--refresh-listing`           | off                  | re-fetch the /decks list to pick up new decklists                              |
+| `--preview`                   | off                  | also save a PNG of sheet 1 next to each PDF                                    |
 
 ### Basic lands
 
@@ -60,6 +61,17 @@ Each PDF has 5 sheets:
 The site's "Download text file of deck" button builds its file in the browser from
 `_serverside/get-decks.php`. That JSON is cached in `cache/premodernmagic/`; `--refresh-listing` fetches it again.
 The same text files are saved next to the PDFs as `premodernmagic.com__<deck>__.txt`.
+
+### Brews from the app
+
+```bash
+.venv/bin/python -m premodern_cube --brew premodern_app/datalake/brews/scorched-toll.md
+```
+
+Writes `output/brews/<brew>.pdf` with the main deck, then the sideboard, then the brew's testing pool (if it has one),
+one image per copy and with no decklist card. Basic lands rotate through the Premodern artworks, as in the deck PDFs.
+The "Download proxy PDF" button on a brew's page in the app runs the same command, and rebuilds the PDF only when
+the brew's file is newer than it. `--paper`, `--gap-mm`, `--pages` and `--lossless` work here too.
 
 Files written to `data/`:
 

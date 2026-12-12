@@ -8,7 +8,7 @@ from .pdf import CARD_H, CARD_W, PAPERS
 TOL = 0.05  # pt
 
 
-def verify(pdf_path: Path, paper: str, preview_path: Path) -> bool:
+def verify(pdf_path: Path, paper: str, preview_path: Path | None = None) -> bool:
     exp_w, exp_h = PAPERS[paper][:2]
     ok = True
     doc = pymupdf.open(pdf_path)
@@ -32,7 +32,8 @@ def verify(pdf_path: Path, paper: str, preview_path: Path) -> bool:
         print(f"[verify] ! {len(bad_cells)} wrongly sized and {len(clipped)} off-page images on sheet 1")
         ok = False
 
-    page.get_pixmap(dpi=100).save(preview_path)
-    print(f"[verify] preview of sheet 1 written to {preview_path}")
+    if preview_path:
+        page.get_pixmap(dpi=100).save(preview_path)
+        print(f"[verify] preview of sheet 1 written to {preview_path}")
     doc.close()
     return ok

@@ -1,0 +1,59 @@
+---
+deck_id: "td141be8f7b3"
+archetype: "Selesnya Enchantress"
+player: "Devin DuBeau"
+event: "Mogg Monthly: Phyrexian Colaugust"
+event_id: "mogg-monthly-phyrexian-colaugust"
+event_players: 32
+rank: "21"
+record: "2-3-0"
+date: "2026-08-08"
+source: "https://topdeck.gg/event/mogg-monthly-phyrexian-colaugust"
+mainboard_count: 60
+sideboard_count: 15
+---
+
+# Selesnya Enchantress by Devin DuBeau
+
+- **Event:** Mogg Monthly: Phyrexian Colaugust
+- **Date:** 2026-08-08
+- **Rank:** 21
+- **Source:** [TopDeck.gg](https://topdeck.gg/event/mogg-monthly-phyrexian-colaugust)
+
+## Mainboard (60)
+
+- 4 [Argothian Enchantress](../../usg-urzas-saga/green/argothian-enchantress.md)
+- 4 [Brushland](../../ice-ice-age/land/brushland.md)
+- 1 [City of Brass](../../chr-chronicles/land/city-of-brass.md)
+- 4 [Enchantress's Presence](../../ons-onslaught/green/enchantresss-presence.md)
+- 1 [Enlightened Tutor](../../mir-mirage/white/enlightened-tutor.md)
+- 3 [Exploration](../../usg-urzas-saga/green/exploration.md)
+- 5 [Forest](../../4ed-fourth-edition/land/forest-376.md)
+- 1 [Kirtar's Desire](../../ody-odyssey/white/kirtars-desire.md)
+- 4 [Mirri's Guile](../../tmp-tempest/green/mirris-guile.md)
+- 2 [Opalescence](../../uds-urzas-destiny/white/opalescence.md)
+- 2 [Parallax Wave](../../nem-nemesis/white/parallax-wave.md)
+- 2 [Plains](../../4ed-fourth-edition/land/plains-364.md)
+- 2 [Replenish](../../uds-urzas-destiny/white/replenish.md)
+- 3 [Seal of Cleansing](../../nem-nemesis/white/seal-of-cleansing.md)
+- 4 [Serra's Sanctum](../../usg-urzas-saga/land/serras-sanctum.md)
+- 2 [Solitary Confinement](../../jud-judgment/white/solitary-confinement.md)
+- 4 [Sterling Grove](../../inv-invasion/multicolor/sterling-grove.md)
+- 3 [Swords to Plowshares](../../4ed-fourth-edition/white/swords-to-plowshares.md)
+- 4 [Wild Growth](../../4ed-fourth-edition/green/wild-growth.md)
+- 4 [Windswept Heath](../../ons-onslaught/land/windswept-heath.md)
+- 1 [Wooded Foothills](../../ons-onslaught/land/wooded-foothills.md)
+
+## Sideboard (15)
+
+- 3 [Abeyance](../../wth-weatherlight/white/abeyance.md)
+- 2 [Aura of Silence](../../wth-weatherlight/white/aura-of-silence.md)
+- 1 [Elephant Grass](../../vis-visions/green/elephant-grass.md)
+- 2 [Gaea's Blessing](../../wth-weatherlight/green/gaeas-blessing.md)
+- 1 [Karmic Justice](../../ody-odyssey/white/karmic-justice.md)
+- 1 [Ray of Revelation](../../jud-judgment/white/ray-of-revelation.md)
+- 1 [Tormod's Crypt](../../chr-chronicles/colorless/tormods-crypt.md)
+- 2 [Tsabo's Web](../../inv-invasion/colorless/tsabos-web.md)
+- 2 [Xantid Swarm](../../scg-scourge/green/xantid-swarm.md)
+
+Data provided by [TopDeck.gg](https://topdeck.gg)

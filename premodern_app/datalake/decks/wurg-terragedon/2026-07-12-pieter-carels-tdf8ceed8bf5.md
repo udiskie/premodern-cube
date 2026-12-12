@@ -1,0 +1,61 @@
+---
+deck_id: "tdf8ceed8bf5"
+archetype: "WURG Terragedon"
+player: "Pieter Carels"
+event: "Eternal Mania II - Premodern Sunday"
+event_id: "premodern-sunday-1"
+event_players: 55
+rank: "47"
+record: "1-3-2"
+date: "2026-07-12"
+source: "https://topdeck.gg/event/premodern-sunday-1"
+mainboard_count: 60
+sideboard_count: 15
+---
+
+# WURG Terragedon by Pieter Carels
+
+- **Event:** Eternal Mania II - Premodern Sunday
+- **Date:** 2026-07-12
+- **Rank:** 47
+- **Source:** [TopDeck.gg](https://topdeck.gg/event/premodern-sunday-1)
+
+## Mainboard (60)
+
+- 3 [Armageddon](../../4ed-fourth-edition/white/armageddon.md)
+- 3 [Call of the Herd](../../ody-odyssey/green/call-of-the-herd.md)
+- 1 [Earthquake](../../4ed-fourth-edition/red/earthquake.md)
+- 1 [Fire // Ice](../../apc-apocalypse/multicolor/fire-ice.md)
+- 3 [Forest](../../4ed-fourth-edition/land/forest-376.md)
+- 4 [Gemstone Mine](../../wth-weatherlight/land/gemstone-mine.md)
+- 2 [Karplusan Forest](../../ice-ice-age/land/karplusan-forest.md)
+- 4 [Mox Diamond](../../sth-stronghold/colorless/mox-diamond.md)
+- 1 [Naturalize](../../ons-onslaught/green/naturalize.md)
+- 2 [Plains](../../4ed-fourth-edition/land/plains-364.md)
+- 1 [Pyroclasm](../../ice-ice-age/red/pyroclasm.md)
+- 3 [Rishadan Port](../../mmq-mercadian-masques/land/rishadan-port.md)
+- 1 [Seal of Cleansing](../../nem-nemesis/white/seal-of-cleansing.md)
+- 4 [Swords to Plowshares](../../4ed-fourth-edition/white/swords-to-plowshares.md)
+- 4 [Sylvan Library](../../4ed-fourth-edition/green/sylvan-library.md)
+- 4 [Terravore](../../ody-odyssey/green/terravore.md)
+- 4 [Treetop Village](../../ulg-urzas-legacy/land/treetop-village.md)
+- 4 [Wasteland](../../tmp-tempest/land/wasteland.md)
+- 3 [Weathered Wayfarer](../../ons-onslaught/white/weathered-wayfarer.md)
+- 4 [Wild Mongrel](../../ody-odyssey/green/wild-mongrel.md)
+- 4 [Windswept Heath](../../ons-onslaught/land/windswept-heath.md)
+
+## Sideboard (15)
+
+- 1 [Aura of Silence](../../wth-weatherlight/white/aura-of-silence.md)
+- 1 [Circle of Protection: Red](../../4ed-fourth-edition/white/circle-of-protection-red.md)
+- 1 [Cursed Totem](../../mir-mirage/colorless/cursed-totem.md)
+- 1 [Enlightened Tutor](../../mir-mirage/white/enlightened-tutor.md)
+- 2 [Pyroblast](../../ice-ice-age/red/pyroblast.md)
+- 3 [Pyroclasm](../../ice-ice-age/red/pyroclasm.md)
+- 2 [Ray of Revelation](../../jud-judgment/white/ray-of-revelation.md)
+- 1 [Red Elemental Blast](../../4ed-fourth-edition/red/red-elemental-blast.md)
+- 1 [Reprisal](../../all-alliances/white/reprisal-13a.md)
+- 1 [Tormod's Crypt](../../chr-chronicles/colorless/tormods-crypt.md)
+- 1 [Zuran Orb](../../ice-ice-age/colorless/zuran-orb.md)
+
+Data provided by [TopDeck.gg](https://topdeck.gg)
